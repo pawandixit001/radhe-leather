@@ -268,9 +268,6 @@ export function ProductsView({
                           {item.name}
                         </button>
                       </h2>
-                      <p className="mt-1.5 font-body text-body-sm text-light-on-surface-variant">
-                        {item.summary}
-                      </p>
                     </div>
 
                     <div className="pt-4 border-t border-light-outline-variant flex flex-col gap-3">
@@ -279,18 +276,18 @@ export function ProductsView({
                         <span>{item.leadTime}</span>
                       </div>
 
-                      <div className="grid grid-cols-2 gap-2">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                         <button
                           type="button"
                           onClick={() => setInspectProduct(item)}
-                          className="px-2.5 sm:px-3 py-2.5 border border-light-outline text-light-on-surface rounded-sm font-label text-[11px] sm:text-label-md uppercase tracking-wider hover:bg-light-surface-container-high transition-colors cursor-pointer whitespace-nowrap"
+                          className="w-full px-3 py-2.5 border border-light-outline text-light-on-surface rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-surface-container-high transition-colors cursor-pointer whitespace-nowrap"
                         >
                           View Specs
                         </button>
                         <button
                           type="button"
                           onClick={() => handleQuickAdd(item)}
-                          className={`px-2.5 sm:px-3 py-2.5 rounded-sm font-label text-[11px] sm:text-label-md uppercase tracking-wider transition-colors cursor-pointer whitespace-nowrap ${
+                          className={`w-full px-3 py-2.5 rounded-sm font-label text-label-md uppercase tracking-wider transition-colors cursor-pointer whitespace-nowrap ${
                             justAdded
                               ? 'bg-whatsapp text-on-whatsapp'
                               : inBasket

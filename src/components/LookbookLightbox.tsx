@@ -50,7 +50,7 @@ export function LookbookLightbox({
       className="no-print fixed inset-0 z-50 flex items-center justify-center bg-espresso/90 p-4 sm:p-8"
       role="dialog"
       aria-modal="true"
-      aria-label="Atelier Lookbook Viewer"
+      aria-label="Atelier Gallery Viewer"
       onClick={onClose}
     >
       <div
@@ -60,7 +60,7 @@ export function LookbookLightbox({
         <div className="flex items-center justify-between gap-3 px-4 sm:px-5 py-3.5 border-b border-dark-outline-variant">
           <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
             <span className="font-label text-label-sm uppercase tracking-widest text-gold truncate">
-              Atelier Lookbook · Detail View
+              Radhe Leather Gallery
             </span>
             <span className="font-mono text-label-sm text-dark-outline tabular-nums shrink-0">
               0{activeIndex + 1} / 0{items.length}
@@ -91,7 +91,7 @@ export function LookbookLightbox({
           <button
             type="button"
             onClick={handlePrev}
-            aria-label="Previous lookbook plate"
+            aria-label="Previous photo"
             className="absolute left-2.5 sm:left-3 top-1/2 -translate-y-1/2 w-11 h-11 inline-flex items-center justify-center bg-espresso/85 border border-dark-outline-variant text-on-espresso hover:text-gold hover:border-gold rounded-sm transition-colors cursor-pointer"
           >
             <span className="material-symbols-outlined" aria-hidden="true">
@@ -102,7 +102,7 @@ export function LookbookLightbox({
           <button
             type="button"
             onClick={handleNext}
-            aria-label="Next lookbook plate"
+            aria-label="Next photo"
             className="absolute right-2.5 sm:right-3 top-1/2 -translate-y-1/2 w-11 h-11 inline-flex items-center justify-center bg-espresso/85 border border-dark-outline-variant text-on-espresso hover:text-gold hover:border-gold rounded-sm transition-colors cursor-pointer"
           >
             <span className="material-symbols-outlined" aria-hidden="true">
@@ -116,11 +116,11 @@ export function LookbookLightbox({
             {currentItem.caption}
           </p>
           <div className="flex items-center gap-1.5">
-            {items.map((plate, idx) => (
+            {items.map((item, idx) => (
               <button
-                key={plate.caption}
+                key={item.caption}
                 type="button"
-                aria-label={`View plate ${idx + 1}`}
+                aria-label={`View photo ${idx + 1}`}
                 onClick={() => onSelectIndex(idx)}
                 className={`h-1.5 rounded-sm transition-all cursor-pointer ${
                   idx === activeIndex ? 'w-6 bg-gold' : 'w-2 bg-dark-outline-variant hover:bg-dark-outline'

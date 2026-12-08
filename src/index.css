@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-gold: #C5A059;
+  --color-gold: #C5A253;
   --color-espresso: #161310;
   --color-on-espresso: #FAF7F2;
   --color-whatsapp: #127A3E;
   --color-whatsapp-hover: #0E6332;
   --color-on-whatsapp: #FFFFFF;
 
-  --color-light-primary: #603610;
+  --color-light-primary: #6B3F1D;
   --color-light-on-primary: #FFFFFF;
-  --color-light-primary-container: #7C4D25;
+  --color-light-primary-container: #855027;
   --color-light-on-primary-container: #FFC294;
   --color-light-secondary: #775A19;
   --color-light-on-secondary: #FFFFFF;
@@ -20,19 +20,19 @@
   --color-light-on-error: #FFFFFF;
   --color-light-error-container: #FFDAD6;
   --color-light-on-error-container: #93000A;
-  --color-light-background: #FFF8F5;
-  --color-light-on-background: #1F1B18;
-  --color-light-surface: #FFF8F5;
-  --color-light-surface-dim: #E1D8D3;
-  --color-light-surface-bright: #FFF8F5;
+  --color-light-background: #F8F3EA;
+  --color-light-on-background: #1A1A1A;
+  --color-light-surface: #F8F3EA;
+  --color-light-surface-dim: #DFD6C7;
+  --color-light-surface-bright: #F8F3EA;
   --color-light-surface-container-lowest: #FFFFFF;
-  --color-light-surface-container-low: #FCF2EC;
-  --color-light-surface-container: #F6ECE7;
-  --color-light-surface-container-high: #F0E6E1;
-  --color-light-surface-container-highest: #EAE1DB;
-  --color-light-on-surface: #1F1B18;
-  --color-light-surface-variant: #F3DFD2;
-  --color-light-on-surface-variant: #51443B;
+  --color-light-surface-container-low: #F3ECE0;
+  --color-light-surface-container: #ECE4D5;
+  --color-light-surface-container-high: #E5DBCA;
+  --color-light-surface-container-highest: #DED2BE;
+  --color-light-on-surface: #1A1A1A;
+  --color-light-surface-variant: #EFE5D6;
+  --color-light-on-surface-variant: #4F4339;
   --color-light-outline: #83746A;
   --color-light-outline-variant: #D6C3B7;
   --color-light-inverse-surface: #342F2C;
@@ -61,8 +61,8 @@
   --color-dark-outline: #9E8E83;
   --color-dark-outline-variant: #51443B;
 
-  --font-display: "Playfair Display", "Noto Serif", Georgia, "Times New Roman", Times, serif;
-  --font-headline: "Playfair Display", "Noto Serif", Georgia, "Times New Roman", Times, serif;
+  --font-display: "Playfair Display", "Cormorant Garamond", "Noto Serif", Georgia, "Times New Roman", Times, serif;
+  --font-headline: "Playfair Display", "Cormorant Garamond", "Noto Serif", Georgia, "Times New Roman", Times, serif;
   --font-title: "Raleway", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-body: "Raleway", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-label: "Raleway", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;

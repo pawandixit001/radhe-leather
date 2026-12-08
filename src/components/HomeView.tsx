@@ -310,7 +310,7 @@ export function HomeView({
                 onClick={() => handleSelectStandard('quality', true)}
                 className="inline-flex items-center gap-2 font-label text-label-md uppercase tracking-wider text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change cursor-pointer"
               >
-                <span>Inspect Our QC Protocol</span>
+                <span>View Quality Protocol</span>
               </button>
             </div>
           </div>
@@ -346,7 +346,7 @@ export function HomeView({
             </h2>
           </div>
           <p className="font-body text-body-sm text-light-on-surface-variant">
-            Select any photograph to inspect full-resolution detail.
+            Select any photograph to view full resolution.
           </p>
         </div>
 
@@ -371,9 +371,6 @@ export function HomeView({
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]"
                 />
-                <span className="absolute bottom-3 right-3 bg-espresso/85 border border-dark-outline-variant text-on-espresso px-3 py-1.5 rounded-sm font-label text-label-sm uppercase tracking-wider opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-state-change">
-                  Plate 0{idx + 1} · Inspect
-                </span>
               </button>
               <figcaption className="font-body text-body-sm text-light-on-surface-variant">
                 {item.caption}
@@ -533,7 +530,7 @@ export function HomeView({
                     </p>
                   </div>
                   <div className="pt-4 border-t border-light-outline-variant flex items-center justify-between font-label text-label-sm uppercase tracking-wider text-light-primary">
-                    <span>Inspect Specifications</span>
+                    <span>View Specifications</span>
                     <span
                       className="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:translate-x-1"
                       aria-hidden="true"

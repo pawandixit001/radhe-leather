@@ -131,7 +131,7 @@ export function Footer({ onNavigate }: FooterProps) {
         </div>
       </div>
 
-      <div className="border-t border-dark-outline-variant py-5 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 sm:gap-4">
+      <div className="border-t border-dark-outline-variant pt-5 pb-20 sm:pb-6 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 sm:gap-4">
         <p className="font-body text-body-sm text-dark-outline">
           © 2026 Radhe Leather Co. All rights reserved.
         </p>

@@ -17,7 +17,7 @@ export function FloatingWhatsAppButton({
   return (
     <div
       className={`no-print fixed right-4 sm:right-7 z-40 group transition-all duration-state-change ${
-        offsetForStickyBar ? 'bottom-28 sm:bottom-20' : 'bottom-5 sm:bottom-7'
+        offsetForStickyBar ? 'bottom-[116px] sm:bottom-[84px]' : 'bottom-[20px]'
       }`}
     >
       {/* Hover / Focus Tooltip */}

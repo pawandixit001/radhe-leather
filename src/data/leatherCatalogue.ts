@@ -26,21 +26,21 @@ export const STITCH_IMAGES = {
   shoesLoafers: '/images/shoes-loafers.jpg',
   duffleTanTravel: '/images/duffle-tan-travel.jpg',
   leatherTexture: '/images/leather-texture.jpg',
-  catAccessoriesPlate: '/images/plate-accessories-hero.svg',
   oemPackaging: '/images/oem-embossing.jpg',
   qaStitching: '/images/qc-hides-hardware.jpg',
   exportLogistics: '/images/export-warehouse.jpg',
-  plateBucketBag: '/images/plate-bucket-bag.svg',
-  plateBomberJacket: '/images/plate-bomber-jacket.svg',
-  plateLeatherBlazer: '/images/plate-leather-blazer.svg',
-  plateSlimCardholder: '/images/plate-slim-cardholder.svg',
-  plateCaptoeOxford: '/images/plate-captoe-oxford.svg',
-  plateChelseaBoot: '/images/plate-chelsea-boot.svg',
-  plateLaptopBriefcase: '/images/plate-laptop-briefcase.svg',
-  plateMessengerSatchel: '/images/plate-messenger-satchel.svg',
-  platePassportSet: '/images/plate-passport-set.svg',
-  plateWatchRoll: '/images/plate-watch-roll.svg',
-  plateValetDesk: '/images/plate-valet-desk.svg',
+  watchRollStudio: '/images/watch-roll-studio.jpg',
+  passportHolderStudio: '/images/passport-holder-studio.jpg',
+  cardholderStudio: '/images/cardholder-studio.jpg',
+  doppKitStudio: '/images/dopp-kit-studio.jpg',
+  briefcaseStudio: '/images/briefcase-studio.jpg',
+  oxfordShoeStudio: '/images/oxford-shoe-studio.jpg',
+  bucketBagStudio: '/images/bucket-bag-studio.jpg',
+  bomberJacketStudio: '/images/bomber-jacket-studio.jpg',
+  leatherBlazerStudio: '/images/leather-blazer-studio.jpg',
+  chelseaBootStudio: '/images/chelsea-boot-studio.jpg',
+  messengerBagStudio: '/images/messenger-bag-studio.jpg',
+  valetDeskStudio: '/images/valet-desk-studio.jpg',
 };
 
 export const PRODUCT_CATEGORIES: ProductCategory[] = [
@@ -101,8 +101,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Passport sleeves, watch rolls, desk mats, and corporate gifting leather sets.',
     moqLabel: 'MOQ: 100 PCS',
-    image: STITCH_IMAGES.catAccessoriesPlate,
-    imageAlt: 'Genuine leather passport holder, watch roll, and valet tray specification plate',
+    image: STITCH_IMAGES.watchRollStudio,
+    imageAlt: 'Three-slot dark brown pebbled leather travel watch roll with suede cushions',
   },
 ];
 
@@ -174,8 +174,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Chestnut', 'Warm Taupe', 'Espresso', 'Black'],
     oemOptions: ['Foil Logo Stamp', 'Custom Hangtags', 'Cotton Dust Bag'],
     packingSpec: 'Individual dust cover + corrugated export carton (12 pcs/carton)',
-    image: STITCH_IMAGES.plateBucketBag,
-    imageAlt: 'Drawstring Atelier Bucket Bag specification plate',
+    image: STITCH_IMAGES.bucketBagStudio,
+    imageAlt: 'Chestnut brown drum-milled cowhide drawstring leather bucket bag with brass eyelets',
   },
 
   // Jackets
@@ -222,8 +222,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Chestnut Brown', 'Espresso', 'Midnight Black'],
     oemOptions: ['Embossed Leather Patch', 'Custom Lining Print', 'Private Label Hangtag'],
     packingSpec: 'Individual poly-sleeve + desiccant + waterproofed export carton',
-    image: STITCH_IMAGES.plateBomberJacket,
-    imageAlt: 'Heritage Flight Bomber Jacket technical specification plate',
+    image: STITCH_IMAGES.bomberJacketStudio,
+    imageAlt: 'Chestnut brown waxed sheep leather flight bomber jacket with ribbed cuffs and brass zip',
   },
   {
     id: 'jk-tailored-blazer',
@@ -245,8 +245,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Dark Espresso', 'Black', 'Saddle Cognac'],
     oemOptions: ['Custom Inner Pocket Label', 'Branded Garment Cover', 'Bespoke Sizing'],
     packingSpec: 'Garment bag on wide-shoulder hanger in reinforced export box',
-    image: STITCH_IMAGES.plateLeatherBlazer,
-    imageAlt: 'Two-Button Tailored Leather Blazer pattern specification plate',
+    image: STITCH_IMAGES.leatherBlazerStudio,
+    imageAlt: 'Dark espresso two-button tailored genuine lambskin leather blazer on wooden hanger',
   },
 
   // Wallets & Belts
@@ -316,8 +316,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Obsidian', 'Saddle Tan', 'Deep Forest', 'Oxblood'],
     oemOptions: ['Foil Monogramming', 'Blind Deboss', 'Presentation Box'],
     packingSpec: 'Individual cotton sleeve + rigid gift box + export carton',
-    image: STITCH_IMAGES.plateSlimCardholder,
-    imageAlt: 'Minimalist Six-Card Slim Sleeve technical specification plate',
+    image: STITCH_IMAGES.cardholderStudio,
+    imageAlt: 'Dark brown full-grain genuine leather six-card slim sleeve with stitched edges',
   },
 
   // Shoes & Loafers
@@ -364,8 +364,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Jet Black', 'Dark Espresso', 'Antique Cognac'],
     oemOptions: ['Bespoke Last Adjustments', 'Private Label Sock Stamp', 'Custom Box'],
     packingSpec: 'Tissue-wrapped pair in cotton dust bags + 10 pairs/master carton',
-    image: STITCH_IMAGES.plateCaptoeOxford,
-    imageAlt: 'Executive Cap-Toe Dress Oxford technical specification plate',
+    image: STITCH_IMAGES.oxfordShoeStudio,
+    imageAlt: 'Dark espresso full-grain leather cap-toe dress oxford shoes',
   },
   {
     id: 'sl-chelsea-boot',
@@ -387,8 +387,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Snuff Suede', 'Espresso Pull-Up', 'Black'],
     oemOptions: ['Custom Pull-Tab Jacquard', 'Private Label Insole', 'Branded Carton'],
     packingSpec: 'Pair packed with collar shapers + dust bags + export box',
-    image: STITCH_IMAGES.plateChelseaBoot,
-    imageAlt: 'Pull-On Suede & Grain Chelsea Boot technical specification plate',
+    image: STITCH_IMAGES.chelseaBootStudio,
+    imageAlt: 'Snuff suede and espresso full-grain leather ankle Chelsea boots with stacked heel',
   },
 
   // Laptop & Duffle Bags
@@ -435,8 +435,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Chestnut', 'Espresso', 'Saddle Tan', 'Black'],
     oemOptions: ['Front Flap Debossing', 'Metal Nameplate', 'Custom Gift Packaging'],
     packingSpec: 'Protective foam corners + dust bag + moisture-barrier export carton',
-    image: STITCH_IMAGES.plateLaptopBriefcase,
-    imageAlt: '16-Inch Executive Laptop Briefcase specification plate',
+    image: STITCH_IMAGES.briefcaseStudio,
+    imageAlt: 'Chestnut brown full-grain 16-inch executive leather laptop briefcase with brass clasp',
   },
   {
     id: 'ld-messenger-satchel',
@@ -458,8 +458,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Distressed Tan', 'Dark Brown', 'Black'],
     oemOptions: ['Blind Logo Stamp', 'Custom Woven Care Card', 'Dust Bag'],
     packingSpec: 'Individual dust cover + silica desiccant + 6 pcs/export carton',
-    image: STITCH_IMAGES.plateMessengerSatchel,
-    imageAlt: 'Heritage Saddle Messenger Bag technical specification plate',
+    image: STITCH_IMAGES.messengerBagStudio,
+    imageAlt: 'Distressed saddle tan oil-tanned buffalo leather crossbody messenger satchel with brass buckles',
   },
 
   // Accessories
@@ -483,8 +483,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Saddle Tan', 'Navy', 'Espresso', 'Black'],
     oemOptions: ['Gold Foil Monogram', 'Blind Deboss', 'Presentation Gift Box'],
     packingSpec: 'Paired inside velvet-lined rigid presentation box',
-    image: STITCH_IMAGES.platePassportSet,
-    imageAlt: 'Passport Sleeve & Luggage Tag Set specification plate',
+    image: STITCH_IMAGES.passportHolderStudio,
+    imageAlt: 'Dark brown full-grain leather passport holder and luggage tag with contrast stitching',
   },
   {
     id: 'ac-watch-roll',
@@ -506,8 +506,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Cognac / Sand Suede', 'Espresso / Taupe', 'Black / Charcoal'],
     oemOptions: ['Custom Snap Engraving', 'Foil Logo Stamp', 'Rigid Luxury Box'],
     packingSpec: 'Individual dust pouch + rigid outer box + export master carton',
-    image: STITCH_IMAGES.plateWatchRoll,
-    imageAlt: 'Three-Slot Travel Watch Roll specification plate',
+    image: STITCH_IMAGES.watchRollStudio,
+    imageAlt: 'Dark brown pebbled cowhide three-slot leather travel watch roll with suede cushions',
   },
   {
     id: 'ac-valet-desk-set',
@@ -529,8 +529,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Saddle Tan', 'Espresso', 'Obsidian Black'],
     oemOptions: ['Hospitality Crest Embossing', 'Custom Size Specs', 'Gift Box'],
     packingSpec: 'Flat-packed with protective interleaf + export carton',
-    image: STITCH_IMAGES.plateValetDesk,
-    imageAlt: 'Executive Valet Tray & Desk Mat specification plate',
+    image: STITCH_IMAGES.valetDeskStudio,
+    imageAlt: 'Saddle tan vegetable-tanned leather snap-corner executive valet tray and stitched desk mat',
   },
 ];
 
@@ -544,13 +544,13 @@ export const LOOKBOOK_ITEMS = [
     caption: 'Atelier bench craft — Precision hand-awl stitching and edge finishing on vegetable-tanned leather.',
   },
   {
-    id: 'bag',
+    id: 'dopp-kit',
     spanFull: false,
     aspect: 'aspect-[4/3]',
-    image: STITCH_IMAGES.handbagBrown,
-    alt: 'Brown premium structured genuine leather handbag on warm tan stone pedestal',
+    image: STITCH_IMAGES.doppKitStudio,
+    alt: 'Dark brown pebbled full-grain leather travel dopp kit with brass zipper and snap pouch',
     caption:
-      'Structured leatherwork — Brown full-grain handbag in warm studio lighting.',
+      'Travel leatherwork — Dark brown pebbled cowhide dopp kit and snapped utility tray.',
   },
   {
     id: 'wallet',
