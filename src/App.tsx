@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { CataloguePdfModal } from './components/CataloguePdfModal';
 import { ContactQuoteView } from './components/ContactQuoteView';
+import { FloatingWhatsAppButton } from './components/FloatingWhatsAppButton';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { HomeView, StandardTab } from './components/HomeView';
@@ -191,6 +192,10 @@ export default function App() {
         activeIndex={lightboxIndex}
         onSelectIndex={setLightboxIndex}
         onClose={() => setLightboxIndex(null)}
+      />
+
+      <FloatingWhatsAppButton
+        offsetForStickyBar={route === 'products' && basket.length > 0}
       />
     </div>
   );
