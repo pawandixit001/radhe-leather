@@ -50,7 +50,7 @@ const STANDARD_TABS: {
     subtitle:
       'From custom heated brass debossing dies to Pantone-matched drum dyeing and rigid presentation boxes, we manufacture retail-ready lines starting at 100 pieces per style.',
     image: STITCH_IMAGES.oemPackaging,
-    imageAlt: 'Custom leather embossing, private-label presentation box, and dust bag packaging',
+    imageAlt: 'Hot-foil brass stamping machine embossing a gold logo onto a brown genuine leather wallet',
     ledgerTitle: 'OEM Production Benchmarks',
     ledgerBadge: 'Private Label',
     ctaLabel: 'Discuss OEM Specifications',
@@ -64,7 +64,7 @@ const STANDARD_TABS: {
     subtitle:
       'Every export order in Jajmau is tracked through three documented checkpoints—from raw hide selection to hardware tension and final carton sealing.',
     image: STITCH_IMAGES.qaStitching,
-    imageAlt: 'Macro view of waxed linen stitching, burnished edges, and brushed solid brass hardware',
+    imageAlt: 'Inspector checking cognac brown leather hide with a dial thickness gauge beside brass buckles and zippers',
     ledgerTitle: 'Factory Inspection Benchmarks',
     ledgerBadge: 'Kanpur QC',
     ctaLabel: 'Request Sample & Swatches',
@@ -78,7 +78,7 @@ const STANDARD_TABS: {
     subtitle:
       'Whether shipping an urgent 100-piece boutique run by air cargo or multi-thousand-piece LCL/FCL container volume by sea, every carton is sealed for international transit.',
     image: STITCH_IMAGES.exportLogistics,
-    imageAlt: 'Export-grade kraft cartons and wrapped leather goods ready for air and sea freight',
+    imageAlt: 'Stacked MADE IN INDIA export cartons on pallets staged in an air and sea freight warehouse',
     ledgerTitle: 'Export Logistics Benchmarks',
     ledgerBadge: 'Air & Sea',
     ctaLabel: 'Request FOB / CIF Quote',
@@ -132,48 +132,51 @@ export function HomeView({
   return (
     <>
       {/* 1. Montblanc-Inspired Full-Bleed Hero Section */}
-      <section className="relative bg-espresso text-on-espresso overflow-hidden min-h-[640px] flex items-center">
+      <section className="relative bg-espresso text-on-espresso overflow-hidden min-h-[520px] sm:min-h-[640px] flex items-center">
         <ResilientImage
           src={STITCH_IMAGES.heroAtelier}
           alt="Handcrafted saddle tan genuine leather handbag and weekender duffle bag by Radhe Leather Co."
+          width={1408}
+          height={792}
+          loading="eager"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-espresso via-espresso/85 to-espresso/25" />
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 w-full py-20 lg:py-28">
-          <div className="max-w-2xl flex flex-col gap-6">
+        <div className="absolute inset-0 bg-gradient-to-r from-espresso via-espresso/85 to-espresso/30" />
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-14 sm:py-20 lg:py-28">
+          <div className="max-w-2xl flex flex-col gap-5 sm:gap-6">
             <div className="w-12 h-px bg-gold" />
-            <p className="font-label text-label-md uppercase tracking-widest text-gold">
+            <p className="font-label text-label-sm sm:text-label-md uppercase tracking-widest text-gold">
               International B2B Leather Manufacturer &amp; Exporter
             </p>
             <h1 className="font-display text-display-lg-mobile lg:text-display-lg text-on-espresso text-balance">
               Made in Kanpur, Shipped Worldwide.
             </h1>
-            <p className="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+            <p className="font-body text-body-md sm:text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
               Radhe Leather Co. partners with international importers, fashion brands, and
               private-label buyers across the USA, UK, Europe, Dubai, and India—delivering genuine
               leather goods from Jajmau, Kanpur with flexible, scalable production capacity tailored
               to buyer demand.
             </p>
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3 sm:gap-4 pt-2">
               <button
                 type="button"
                 onClick={() => onNavigate('contact')}
-                className="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3.5 rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container cursor-pointer whitespace-nowrap"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-5 sm:px-6 py-3.5 rounded-sm font-label text-label-md sm:text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-light-primary-container cursor-pointer sm:whitespace-nowrap text-center"
               >
                 <span>Request B2B Quote</span>
               </button>
               <button
                 type="button"
                 onClick={onOpenCataloguePdf}
-                className="inline-flex items-center justify-center gap-2.5 border border-gold text-on-espresso bg-espresso/60 px-6 py-3.5 rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high cursor-pointer whitespace-nowrap"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 border border-gold text-on-espresso bg-espresso/60 px-5 sm:px-6 py-3.5 rounded-sm font-label text-label-md sm:text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high cursor-pointer sm:whitespace-nowrap text-center"
               >
-                <span className="material-symbols-outlined text-title-md text-gold" aria-hidden="true">
+                <span className="material-symbols-outlined text-title-md text-gold shrink-0" aria-hidden="true">
                   download
                 </span>
                 <span>Download Product Catalogue PDF</span>
               </button>
             </div>
-            <div className="flex flex-wrap items-center gap-6 pt-4 border-t border-dark-outline-variant">
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3 pt-4 border-t border-dark-outline-variant">
               <a
                 href={`https://wa.me/${EXPORT_CONTACT.whatsappNumber}`}
                 target="_blank"
@@ -204,7 +207,7 @@ export function HomeView({
 
       {/* 2. Trust & Key Export Metrics Strip */}
       <section className="bg-light-surface-container-low border-b border-light-outline-variant">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x lg:divide-light-outline-variant">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 lg:gap-0 lg:divide-x lg:divide-light-outline-variant">
           <div className="flex flex-col gap-1 lg:pr-8">
             <span className="font-mono text-mono-md text-light-secondary uppercase">
               Capacity: As Per Buyer Demand
@@ -255,9 +258,9 @@ export function HomeView({
       {/* 3. Company Introduction & Kanpur Heritage */}
       <section
         id="about-kanpur"
-        className="scroll-mt-24 py-16 lg:py-24 max-w-7xl mx-auto px-6 lg:px-8"
+        className="scroll-mt-24 py-14 sm:py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
       >
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div className="lg:col-span-6 flex flex-col gap-5">
             <div className="w-12 h-px bg-gold" />
             <p className="font-label text-label-md uppercase tracking-widest text-light-secondary">
@@ -278,7 +281,7 @@ export function HomeView({
               selection to export-safe carton packing.
             </p>
 
-            <dl className="grid grid-cols-3 gap-4 py-4 border-y border-light-outline-variant">
+            <dl className="grid grid-cols-1 sm:grid-cols-3 gap-4 py-4 border-y border-light-outline-variant">
               {KANPUR_HIGHLIGHTS.map((item) => (
                 <div key={item.label}>
                   <dt className="font-label text-label-sm uppercase tracking-wider text-light-secondary">
@@ -315,22 +318,24 @@ export function HomeView({
           <div className="lg:col-span-6">
             <div className="aspect-[16/10] overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container">
               <ResilientImage
-                src={STITCH_IMAGES.craftWorkshop}
-                alt="Illustrative leather craftsmanship showing artisan hands measuring and stitching genuine tan leather"
+                src={STITCH_IMAGES.kanpurFactory}
+                alt="Indian leather craftsperson stitching a tan leather panel on a flatbed machine in our Kanpur workshop"
+                width={960}
+                height={720}
+                loading="lazy"
                 className="w-full h-full object-cover"
               />
             </div>
             <p className="mt-2 font-body text-body-sm text-light-on-surface-variant">
-              Illustrative craftsmanship visual · Actual Radhe Leather Co. factory photos available
-              upon inquiry.
+              Kanpur workshop craftsmanship · Dedicated line supervision from raw hide grading to export packing.
             </p>
           </div>
         </div>
       </section>
 
       {/* 3b. Atelier Editorial Lookbook Gallery */}
-      <section className="pb-16 lg:pb-24 max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <section className="pb-14 sm:pb-16 lg:pb-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
           <div className="flex flex-col gap-3 max-w-2xl">
             <div className="w-12 h-px bg-gold" />
             <p className="font-label text-label-md uppercase tracking-widest text-light-secondary">
@@ -361,9 +366,12 @@ export function HomeView({
                 <ResilientImage
                   src={item.image}
                   alt={item.alt}
+                  width={item.spanFull ? 1408 : 960}
+                  height={item.spanFull ? 792 : 720}
+                  loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-[1.03]"
                 />
-                <span className="absolute bottom-3 right-3 bg-espresso/85 border border-dark-outline-variant text-on-espresso px-3 py-1.5 rounded-sm font-label text-label-sm uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity duration-state-change">
+                <span className="absolute bottom-3 right-3 bg-espresso/85 border border-dark-outline-variant text-on-espresso px-3 py-1.5 rounded-sm font-label text-label-sm uppercase tracking-wider opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-state-change">
                   Plate 0{idx + 1} · Inspect
                 </span>
               </button>
@@ -376,9 +384,9 @@ export function HomeView({
       </section>
 
       {/* 4. Featured Product Categories (6 Categories) */}
-      <section className="bg-light-surface-container-low border-y border-light-outline-variant py-16 lg:py-24">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <section className="bg-light-surface-container-low border-y border-light-outline-variant py-14 sm:py-16 lg:py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
             <div className="flex flex-col gap-3 max-w-2xl">
               <div className="w-12 h-px bg-gold" />
               <p className="font-label text-label-md uppercase tracking-widest text-light-secondary">
@@ -395,13 +403,13 @@ export function HomeView({
             <button
               type="button"
               onClick={() => onNavigate('products', { category: 'all' })}
-              className="inline-flex items-center justify-center gap-2 border border-light-outline text-light-on-surface bg-transparent px-6 py-3 rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-light-surface-container-high shrink-0 cursor-pointer whitespace-nowrap"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-light-outline text-light-on-surface bg-transparent px-6 py-3 rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-light-surface-container-high shrink-0 cursor-pointer whitespace-nowrap"
             >
               <span>View Full Catalogue</span>
             </button>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
             {PRODUCT_CATEGORIES.map((category) => (
               <button
                 key={category.id}
@@ -413,6 +421,9 @@ export function HomeView({
                   <ResilientImage
                     src={category.image}
                     alt={category.imageAlt}
+                    width={960}
+                    height={720}
+                    loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105"
                   />
                 </div>
@@ -446,9 +457,9 @@ export function HomeView({
       {/* 5. Manufacturing, OEM & Export Pillars */}
       <section
         id="manufacturing"
-        className="scroll-mt-24 py-16 lg:py-24 max-w-7xl mx-auto px-6 lg:px-8"
+        className="scroll-mt-24 py-14 sm:py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
       >
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12">
           <div className="flex flex-col gap-3 max-w-2xl">
             <div className="w-12 h-px bg-gold" />
             <p className="font-label text-label-md uppercase tracking-widest text-light-secondary">
@@ -473,7 +484,7 @@ export function HomeView({
           </div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
           {MANUFACTURING_PILLARS.map((pillar) => {
             const targetTab: StandardTab =
               pillar.id === 'oem-private-label'
@@ -498,10 +509,13 @@ export function HomeView({
                   <ResilientImage
                     src={pillar.image}
                     alt={pillar.imageAlt}
+                    width={960}
+                    height={720}
+                    loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105"
                   />
                 </div>
-                <div className="p-6 flex flex-col gap-3 flex-1 justify-between w-full">
+                <div className="p-5 sm:p-6 flex flex-col gap-3 flex-1 justify-between w-full">
                   <div className="space-y-3">
                     <div className="flex items-center justify-between gap-2">
                       <p className="font-label text-label-md uppercase tracking-wider text-light-secondary">
@@ -537,14 +551,14 @@ export function HomeView({
       {/* 5b. Dedicated Standards & Capabilities Workbench (OEM / Quality / Export) */}
       <section
         id="standards-showcase"
-        className="scroll-mt-24 bg-light-surface-container-low border-t border-light-outline-variant py-16 lg:py-24"
+        className="scroll-mt-24 bg-light-surface-container-low border-t border-light-outline-variant py-14 sm:py-16 lg:py-24"
       >
         {/* Anchor markers for direct scroll & accessibility */}
         <span id="quality-assurance" className="scroll-mt-24 block" />
 
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Segmented Editorial Tab Bar */}
-          <div className="flex flex-wrap items-center gap-2 mb-10">
+          <div className="flex flex-wrap items-center gap-2 mb-8 sm:mb-10">
             {STANDARD_TABS.map((tab) => {
               const active = activeStandardTab === tab.id;
               return (
@@ -552,7 +566,7 @@ export function HomeView({
                   key={tab.id}
                   type="button"
                   onClick={() => handleSelectStandard(tab.id, false)}
-                  className={`px-5 py-3 rounded-sm font-label text-label-md uppercase tracking-wider border transition-colors duration-state-change cursor-pointer whitespace-nowrap flex items-center gap-2.5 ${
+                  className={`px-3.5 py-2.5 sm:px-5 sm:py-3 rounded-sm font-label text-xs sm:text-label-md uppercase tracking-wider border transition-colors duration-state-change cursor-pointer whitespace-nowrap flex items-center gap-2 sm:gap-2.5 ${
                     active
                       ? 'bg-espresso text-on-espresso border-espresso'
                       : 'bg-light-surface-container-lowest text-light-on-surface-variant border-light-outline-variant hover:border-light-primary hover:text-light-on-surface'
@@ -571,7 +585,7 @@ export function HomeView({
             })}
           </div>
 
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-light-outline-variant">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 sm:pb-10 border-b border-light-outline-variant">
             <div className="flex flex-col gap-3 max-w-2xl">
               <div className="w-12 h-px bg-gold" />
               <p className="font-label text-label-md uppercase tracking-widest text-light-secondary">
@@ -586,13 +600,16 @@ export function HomeView({
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+          <div className="mt-10 sm:mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
             {/* Left Column: Macro Craft Photography + Espresso Technical Ledger */}
             <div className="lg:col-span-5 flex flex-col border border-light-outline-variant rounded-sm overflow-hidden bg-espresso text-on-espresso">
               <div className="aspect-[4/3] lg:flex-1 overflow-hidden bg-dark-surface-container">
                 <ResilientImage
                   src={activeTabMeta.image}
                   alt={activeTabMeta.imageAlt}
+                  width={960}
+                  height={720}
+                  loading="lazy"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -672,7 +689,7 @@ export function HomeView({
                       </button>
 
                       {isActive && (
-                        <div className="px-5 pb-6 pl-14 sm:pl-16 space-y-4">
+                        <div className="px-4 sm:px-5 pb-6 pl-4 sm:pl-16 space-y-4">
                           <p className="font-body text-body-md text-light-on-surface-variant text-pretty">
                             {stage.summary}
                           </p>
@@ -692,11 +709,11 @@ export function HomeView({
                               </li>
                             ))}
                           </ul>
-                          <div className="pt-1 flex items-center justify-between text-body-sm">
+                          <div className="pt-1 flex items-center justify-between gap-2 text-body-sm">
                             <span className="font-label text-label-sm uppercase tracking-wider text-light-secondary">
                               {stage.metricLabel}
                             </span>
-                            <span className="font-mono text-light-primary tabular-nums">
+                            <span className="font-mono text-light-primary tabular-nums text-right">
                               {stage.metricValue}
                             </span>
                           </div>
@@ -707,7 +724,7 @@ export function HomeView({
                 })}
               </div>
 
-              <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-5 flex flex-wrap items-center justify-between gap-4">
+              <div className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
                   <p className="font-title text-title-md text-light-on-surface">
                     Evaluate Our Leather &amp; Craft Firsthand
@@ -720,7 +737,7 @@ export function HomeView({
                 <button
                   type="button"
                   onClick={() => onNavigate('contact')}
-                  className="inline-flex items-center gap-2 border border-light-primary text-light-primary px-5 py-2.5 rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-primary hover:text-light-on-primary transition-colors cursor-pointer whitespace-nowrap shrink-0"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-light-primary text-light-primary px-5 py-2.5 rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-primary hover:text-light-on-primary transition-colors cursor-pointer whitespace-nowrap shrink-0"
                 >
                   <span>{activeTabMeta.ctaLabel}</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">
@@ -734,9 +751,9 @@ export function HomeView({
       </section>
 
       {/* 6. What Our Future Partners Can Expect */}
-      <section className="bg-espresso text-on-espresso py-16 lg:py-24">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+      <section className="bg-espresso text-on-espresso py-14 sm:py-16 lg:py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12">
             <div className="max-w-2xl flex flex-col gap-3">
               <div className="w-12 h-px bg-gold mb-1" />
               <p className="font-label text-label-md uppercase tracking-widest text-gold">
@@ -753,7 +770,7 @@ export function HomeView({
             <button
               type="button"
               onClick={() => onNavigate('contact')}
-              className="inline-flex items-center gap-2 border border-gold text-gold px-5 py-3 rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-gold hover:text-espresso transition-colors cursor-pointer whitespace-nowrap shrink-0 self-start lg:self-auto"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-gold text-gold px-5 py-3 rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-gold hover:text-espresso transition-colors cursor-pointer whitespace-nowrap shrink-0"
             >
               <span>Start Partnership Inquiry</span>
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">
@@ -785,7 +802,7 @@ export function HomeView({
       </section>
 
       {/* 7. FAQ Section */}
-      <section className="py-16 lg:py-24 max-w-4xl mx-auto px-6 lg:px-8 w-full">
+      <section className="py-14 sm:py-16 lg:py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div className="flex flex-col gap-3">
             <div className="w-12 h-px bg-gold" />
@@ -829,7 +846,7 @@ export function HomeView({
                   </span>
                 </button>
                 {isOpen && (
-                  <div className="pt-3 pr-8">
+                  <div className="pt-3 pr-2 sm:pr-8">
                     <p className="font-body text-body-md text-light-on-surface-variant">
                       {faq.answer}
                     </p>
@@ -858,8 +875,8 @@ export function HomeView({
       </section>
 
       {/* 8. Final B2B Conversion Banner */}
-      <section className="bg-light-surface-container border-t border-light-outline-variant py-16">
-        <div className="max-w-5xl mx-auto px-6 lg:px-8 text-center flex flex-col items-center gap-6">
+      <section className="bg-light-surface-container border-t border-light-outline-variant py-14 sm:py-16">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center gap-6">
           <p className="font-label text-label-md uppercase tracking-widest text-light-secondary">
             Start Your Sourcing Inquiry
           </p>
@@ -870,11 +887,11 @@ export function HomeView({
             Share your target product category, quantity, and customisation requirements. Our
             Kanpur export desk responds promptly with specifications and pricing.
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
+          <div className="w-full sm:w-auto flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3 sm:gap-4 pt-2">
             <button
               type="button"
               onClick={() => onNavigate('contact')}
-              className="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3.5 rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer whitespace-nowrap"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3.5 rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-light-primary-container transition-colors duration-state-change cursor-pointer whitespace-nowrap"
             >
               <span>Open Get Quote Form</span>
             </button>
@@ -882,7 +899,7 @@ export function HomeView({
               href={`https://wa.me/${EXPORT_CONTACT.whatsappNumber}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 bg-espresso text-on-espresso px-6 py-3.5 rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-light-inverse-surface transition-colors duration-state-change whitespace-nowrap"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-espresso text-on-espresso px-6 py-3.5 rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-light-inverse-surface transition-colors duration-state-change whitespace-nowrap"
             >
               <span className="material-symbols-outlined text-title-md text-gold" aria-hidden="true">
                 chat

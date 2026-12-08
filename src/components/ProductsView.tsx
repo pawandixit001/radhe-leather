@@ -75,8 +75,8 @@ export function ProductsView({
   return (
     <>
       {/* Editorial Catalogue Header */}
-      <section className="bg-espresso text-on-espresso border-b border-dark-outline-variant py-14 lg:py-20">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col lg:flex-row lg:items-end justify-between gap-8">
+      <section className="bg-espresso text-on-espresso border-b border-dark-outline-variant py-12 sm:py-14 lg:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-end justify-between gap-6 sm:gap-8">
           <div className="max-w-2xl flex flex-col gap-4">
             <div className="w-12 h-px bg-gold" />
             <p className="font-label text-label-md uppercase tracking-widest text-gold">
@@ -85,7 +85,7 @@ export function ProductsView({
             <h1 className="font-display text-display-md-mobile lg:text-display-lg text-on-espresso text-balance">
               {activeCategoryObj ? activeCategoryObj.name : 'All Genuine Leather Collections'}
             </h1>
-            <p className="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+            <p className="font-body text-body-md sm:text-body-lg text-dark-on-surface-variant text-pretty">
               {activeCategoryObj
                 ? activeCategoryObj.description
                 : 'Select styles across six core categories for OEM manufacturing and private-label export. Initial MOQ: 100 pieces per style, 25–30 day estimated delivery.'}
@@ -96,7 +96,7 @@ export function ProductsView({
             <button
               type="button"
               onClick={onOpenCataloguePdf}
-              className="inline-flex items-center gap-2 border border-gold text-on-espresso bg-espresso/60 px-5 py-3 rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-dark-surface-container-high transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-2 border border-gold text-on-espresso bg-espresso/60 px-4 sm:px-5 py-2.5 sm:py-3 rounded-sm font-label text-xs sm:text-label-md uppercase tracking-wider hover:bg-dark-surface-container-high transition-colors cursor-pointer whitespace-nowrap"
             >
               <span className="material-symbols-outlined text-title-md text-gold" aria-hidden="true">
                 download
@@ -106,7 +106,7 @@ export function ProductsView({
             <button
               type="button"
               onClick={() => onNavigate('contact')}
-              className="inline-flex items-center gap-2 bg-light-primary text-light-on-primary px-5 py-3 rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer whitespace-nowrap"
+              className="inline-flex items-center gap-2 bg-light-primary text-light-on-primary px-4 sm:px-5 py-2.5 sm:py-3 rounded-sm font-label text-xs sm:text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer whitespace-nowrap"
             >
               <span>Proceed to Quote{basket.length > 0 ? ` (${basket.length})` : ''}</span>
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">
@@ -118,8 +118,8 @@ export function ProductsView({
       </section>
 
       {/* Filter & Search Toolbar */}
-      <section className="bg-light-surface-container-low border-b border-light-outline-variant py-6">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col gap-5">
+      <section className="bg-light-surface-container-low border-b border-light-outline-variant py-5 sm:py-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-5">
           {/* Category Filter Tabs */}
           <div className="flex flex-wrap items-center gap-2">
             <button
@@ -199,9 +199,9 @@ export function ProductsView({
       </section>
 
       {/* Product Grid */}
-      <section className="py-12 lg:py-16 max-w-7xl mx-auto px-6 lg:px-8 w-full flex-1">
+      <section className="py-10 sm:py-12 lg:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex-1">
         {filteredProducts.length === 0 ? (
-          <div className="border border-light-outline-variant bg-light-surface-container-low rounded-sm p-12 text-center flex flex-col items-center gap-4">
+          <div className="border border-light-outline-variant bg-light-surface-container-low rounded-sm p-8 sm:p-12 text-center flex flex-col items-center gap-4">
             <span className="material-symbols-outlined text-4xl text-light-outline" aria-hidden="true">
               inventory_2
             </span>
@@ -225,7 +225,7 @@ export function ProductsView({
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
             {filteredProducts.map((item) => {
               const inBasket = basket.some((b) => b.productId === item.id);
               const justAdded = recentlyAddedId === item.id;
@@ -242,17 +242,20 @@ export function ProductsView({
                     <ResilientImage
                       src={item.image}
                       alt={item.imageAlt}
+                      width={960}
+                      height={720}
+                      loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105"
                     />
                   </button>
 
-                  <div className="p-6 flex flex-col flex-1 justify-between gap-4">
+                  <div className="p-5 sm:p-6 flex flex-col flex-1 justify-between gap-4">
                     <div>
                       <div className="flex items-center justify-between gap-2 text-body-sm">
                         <span className="font-mono text-light-secondary tabular-nums">
                           {item.sku}
                         </span>
-                        <span className="font-body text-light-on-surface-variant">
+                        <span className="font-body text-light-on-surface-variant text-right">
                           {item.leatherGrade}
                         </span>
                       </div>
@@ -276,18 +279,18 @@ export function ProductsView({
                         <span>{item.leadTime}</span>
                       </div>
 
-                      <div className="grid grid-cols-2 gap-2.5">
+                      <div className="grid grid-cols-2 gap-2">
                         <button
                           type="button"
                           onClick={() => setInspectProduct(item)}
-                          className="px-3 py-2.5 border border-light-outline text-light-on-surface rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-surface-container-high transition-colors cursor-pointer whitespace-nowrap"
+                          className="px-2.5 sm:px-3 py-2.5 border border-light-outline text-light-on-surface rounded-sm font-label text-[11px] sm:text-label-md uppercase tracking-wider hover:bg-light-surface-container-high transition-colors cursor-pointer whitespace-nowrap"
                         >
                           View Specs
                         </button>
                         <button
                           type="button"
                           onClick={() => handleQuickAdd(item)}
-                          className={`px-3 py-2.5 rounded-sm font-label text-label-md uppercase tracking-wider transition-colors cursor-pointer whitespace-nowrap ${
+                          className={`px-2.5 sm:px-3 py-2.5 rounded-sm font-label text-[11px] sm:text-label-md uppercase tracking-wider transition-colors cursor-pointer whitespace-nowrap ${
                             justAdded
                               ? 'bg-whatsapp text-on-whatsapp'
                               : inBasket
@@ -295,7 +298,7 @@ export function ProductsView({
                               : 'bg-light-primary text-light-on-primary hover:bg-light-primary-container'
                           }`}
                         >
-                          {justAdded ? 'Added to Quote' : inBasket ? 'Add Another' : 'Add to Quote'}
+                          {justAdded ? 'Added' : inBasket ? 'Add Another' : 'Add to Quote'}
                         </button>
                       </div>
                     </div>
@@ -309,13 +312,13 @@ export function ProductsView({
 
       {/* Quote Basket Banner if items added */}
       {basket.length > 0 && (
-        <div className="no-print bg-espresso text-on-espresso border-t border-dark-outline-variant py-4 sticky bottom-0 z-30">
-          <div className="max-w-7xl mx-auto px-6 lg:px-8 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <span className="material-symbols-outlined text-gold" aria-hidden="true">
+        <div className="no-print bg-espresso text-on-espresso border-t border-dark-outline-variant py-3 sm:py-3.5 sticky bottom-0 z-30">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-4">
+            <div className="flex items-center gap-2.5">
+              <span className="material-symbols-outlined text-gold shrink-0" aria-hidden="true">
                 fact_check
               </span>
-              <p className="font-body text-body-md text-on-espresso">
+              <p className="font-body text-body-sm sm:text-body-md text-on-espresso">
                 <span className="font-mono text-gold tabular-nums">{basket.length}</span>{' '}
                 {basket.length === 1 ? 'style' : 'styles'} selected for B2B quotation
               </p>
@@ -323,7 +326,7 @@ export function ProductsView({
             <button
               type="button"
               onClick={() => onNavigate('contact')}
-              className="inline-flex items-center gap-2 bg-light-primary text-light-on-primary px-5 py-2.5 rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer whitespace-nowrap"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-5 py-2.5 rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer whitespace-nowrap"
             >
               <span>Complete Quote Request</span>
               <span className="material-symbols-outlined text-title-md" aria-hidden="true">

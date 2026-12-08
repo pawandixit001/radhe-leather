@@ -57,12 +57,12 @@ export function LookbookLightbox({
         className="max-w-5xl w-full bg-espresso border border-dark-outline-variant rounded-sm overflow-hidden flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between px-5 py-3.5 border-b border-dark-outline-variant">
-          <div className="flex items-center gap-3">
-            <span className="font-label text-label-sm uppercase tracking-widest text-gold">
-              Atelier Lookbook · Illustrative Showcase
+        <div className="flex items-center justify-between gap-3 px-4 sm:px-5 py-3.5 border-b border-dark-outline-variant">
+          <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+            <span className="font-label text-label-sm uppercase tracking-widest text-gold truncate">
+              Atelier Lookbook · Detail View
             </span>
-            <span className="font-mono text-label-sm text-dark-outline tabular-nums">
+            <span className="font-mono text-label-sm text-dark-outline tabular-nums shrink-0">
               0{activeIndex + 1} / 0{items.length}
             </span>
           </div>
@@ -70,7 +70,7 @@ export function LookbookLightbox({
             type="button"
             onClick={onClose}
             aria-label="Close image preview"
-            className="w-9 h-9 inline-flex items-center justify-center text-on-espresso hover:text-gold transition-colors cursor-pointer"
+            className="w-10 h-10 shrink-0 inline-flex items-center justify-center text-on-espresso hover:text-gold transition-colors cursor-pointer"
           >
             <span className="material-symbols-outlined" aria-hidden="true">
               close
@@ -78,10 +78,13 @@ export function LookbookLightbox({
           </button>
         </div>
 
-        <div className="relative aspect-[16/10] w-full bg-dark-surface-container-lowest overflow-hidden">
+        <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full bg-dark-surface-container-lowest overflow-hidden">
           <ResilientImage
             src={currentItem.image}
             alt={currentItem.alt}
+            width={1408}
+            height={792}
+            loading="eager"
             className="w-full h-full object-contain"
           />
 
@@ -89,7 +92,7 @@ export function LookbookLightbox({
             type="button"
             onClick={handlePrev}
             aria-label="Previous lookbook plate"
-            className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 inline-flex items-center justify-center bg-espresso/80 border border-dark-outline-variant text-on-espresso hover:text-gold hover:border-gold rounded-sm transition-colors cursor-pointer"
+            className="absolute left-2.5 sm:left-3 top-1/2 -translate-y-1/2 w-11 h-11 inline-flex items-center justify-center bg-espresso/85 border border-dark-outline-variant text-on-espresso hover:text-gold hover:border-gold rounded-sm transition-colors cursor-pointer"
           >
             <span className="material-symbols-outlined" aria-hidden="true">
               chevron_left
@@ -100,7 +103,7 @@ export function LookbookLightbox({
             type="button"
             onClick={handleNext}
             aria-label="Next lookbook plate"
-            className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 inline-flex items-center justify-center bg-espresso/80 border border-dark-outline-variant text-on-espresso hover:text-gold hover:border-gold rounded-sm transition-colors cursor-pointer"
+            className="absolute right-2.5 sm:right-3 top-1/2 -translate-y-1/2 w-11 h-11 inline-flex items-center justify-center bg-espresso/85 border border-dark-outline-variant text-on-espresso hover:text-gold hover:border-gold rounded-sm transition-colors cursor-pointer"
           >
             <span className="material-symbols-outlined" aria-hidden="true">
               chevron_right

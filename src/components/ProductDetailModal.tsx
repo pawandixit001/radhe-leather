@@ -46,7 +46,7 @@ export function ProductDetailModal({
 
   return (
     <div
-      className="no-print fixed inset-0 z-50 flex items-center justify-center bg-espresso/80 p-4 sm:p-6 overflow-y-auto"
+      className="no-print fixed inset-0 z-50 flex items-center justify-center bg-espresso/80 p-3 sm:p-6 overflow-y-auto"
       role="dialog"
       aria-modal="true"
       aria-labelledby="product-modal-title"
@@ -62,10 +62,13 @@ export function ProductDetailModal({
             <ResilientImage
               src={product.image}
               alt={product.imageAlt}
+              width={960}
+              height={720}
+              loading="lazy"
               className="w-full h-full object-cover"
             />
           </div>
-          <div className="p-6 space-y-4 text-body-sm">
+          <div className="p-4 sm:p-6 space-y-4 text-body-sm">
             <div className="flex items-center justify-between border-b border-light-outline-variant pb-2">
               <span className="font-mono text-light-primary tabular-nums">{product.sku}</span>
               <span className="font-mono text-light-secondary tabular-nums">{product.moq}</span>
@@ -104,7 +107,7 @@ export function ProductDetailModal({
         </div>
 
         {/* Right: OEM Configuration & Add to Quote */}
-        <div className="lg:col-span-7 p-6 lg:p-8 flex flex-col justify-between gap-6">
+        <div className="lg:col-span-7 p-4 sm:p-6 lg:p-8 flex flex-col justify-between gap-6">
           <div>
             <div className="flex items-start justify-between gap-4">
               <div>
@@ -216,7 +219,7 @@ export function ProductDetailModal({
                 </div>
                 <button
                   type="submit"
-                  className="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3 rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3 rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer"
                 >
                   <span>Add to Quote Inquiry</span>
                   <span className="material-symbols-outlined text-title-md" aria-hidden="true">

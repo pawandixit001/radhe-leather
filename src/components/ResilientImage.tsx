@@ -3,16 +3,22 @@ import { useState } from 'react';
 interface ResilientImageProps {
   src: string;
   alt: string;
+  width?: number;
+  height?: number;
   className?: string;
   loading?: 'eager' | 'lazy';
+  decoding?: 'async' | 'sync' | 'auto';
   fallbackLabel?: string;
 }
 
 export function ResilientImage({
   src,
   alt,
+  width = 960,
+  height = 720,
   className = 'w-full h-full object-cover',
-  loading = 'eager',
+  loading = 'lazy',
+  decoding = 'async',
   fallbackLabel,
 }: ResilientImageProps) {
   const [hasError, setHasError] = useState(false);
@@ -41,8 +47,10 @@ export function ResilientImage({
     <img
       src={src}
       alt={alt}
+      width={width}
+      height={height}
       loading={loading}
-      referrerPolicy="no-referrer"
+      decoding={decoding}
       onError={() => setHasError(true)}
       className={className}
     />

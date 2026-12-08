@@ -8,7 +8,7 @@ interface FooterProps {
 export function Footer({ onNavigate }: FooterProps) {
   return (
     <footer className="no-print bg-espresso text-on-espresso border-t border-dark-outline-variant">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
         <div className="flex flex-col gap-3">
           <span className="font-headline text-headline-md text-on-espresso">
             {EXPORT_CONTACT.company}
@@ -131,7 +131,7 @@ export function Footer({ onNavigate }: FooterProps) {
         </div>
       </div>
 
-      <div className="border-t border-dark-outline-variant py-5 px-6 lg:px-8 max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <div className="border-t border-dark-outline-variant py-5 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 sm:gap-4">
         <p className="font-body text-body-sm text-dark-outline">
           © 2026 Radhe Leather Co. All rights reserved.
         </p>

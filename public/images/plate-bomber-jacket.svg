@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Heritage Flight Bomber Jacket">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.14"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="leatherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5328" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#C5A059" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B08A42"/>
+      <stop offset="50%" stop-color="#E4C680"/>
+      <stop offset="100%" stop-color="#9A7430"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="#161310"/>
+  <rect width="960" height="720" filter="url(#grain)" opacity="0.6"/>
+  <!-- Outer stitched craft frame -->
+  <rect x="28" y="28" width="904" height="664" fill="none" stroke="#C5A059" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="38" y="38" width="884" height="644" fill="none" stroke="#C5A059" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <!-- Top specification header -->
+  <text x="64" y="82" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" letter-spacing="3" fill="#C5A059">SKU · RLC-JK-205</text>
+  <text x="896" y="82" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="2" fill="#BFA78A">RADHE LEATHER CO. · KANPUR</text>
+  <line x1="64" y1="100" x2="896" y2="100" stroke="#C5A059" stroke-opacity="0.3" stroke-width="1"/>
+  <!-- Central technical stage -->
+  <rect x="110" y="132" width="740" height="390" rx="4" fill="#211B16" stroke="#C5A059" stroke-opacity="0.25" stroke-width="1"/>
+  <line x1="480" y1="132" x2="480" y2="522" stroke="#C5A059" stroke-opacity="0.1" stroke-dasharray="4 6"/>
+  <line x1="110" y1="327" x2="850" y2="327" stroke="#C5A059" stroke-opacity="0.1" stroke-dasharray="4 6"/>
+  
+      <!-- Structured Bomber Jacket pattern drawing -->
+      <path d="M405,195 L315,220 L275,380 L330,395 L355,280 L355,450 L605,450 L605,280 L630,395 L685,380 L645,220 L555,195 Q480,220 405,195 Z" fill="#4E2E1A" stroke="url(#brassGrad)" stroke-width="2.5"/>
+      <line x1="480" y1="210" x2="480" y2="450" stroke="url(#brassGrad)" stroke-width="3.5" stroke-dasharray="6 3"/>
+      <rect x="355" y="430" width="250" height="22" fill="#291A10" stroke="#C5A059" stroke-width="1.5"/>
+      <path d="M405,195 Q480,170 555,195 L540,225 Q480,235 420,225 Z" fill="#321F13" stroke="url(#brassGrad)" stroke-width="2"/>
+      <line x1="380" y1="365" x2="430" y2="335" stroke="#D4B06A" stroke-width="2.5"/>
+      <line x1="580" y1="365" x2="530" y2="335" stroke="#D4B06A" stroke-width="2.5"/>
+    
+  <!-- Bottom typography band -->
+  <line x1="64" y1="560" x2="896" y2="560" stroke="#C5A059" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="64" y="596" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5" fill="#C5A059">WAXED SHEEP NAPPA · SIZES S–3XL</text>
+  <text x="896" y="596" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="1" fill="#BFA78A">0.9–1.1 MM · TWO-WAY BRASS ZIP</text>
+  <text x="64" y="642" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="600" fill="#F7EFE7">Heritage Flight Bomber Jacket</text>
+</svg>

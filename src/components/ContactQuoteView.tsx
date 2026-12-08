@@ -144,8 +144,8 @@ export function ContactQuoteView({
   return (
     <>
       {/* Editorial Header */}
-      <section className="bg-espresso text-on-espresso border-b border-dark-outline-variant py-14 lg:py-20">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+      <section className="bg-espresso text-on-espresso border-b border-dark-outline-variant py-12 sm:py-14 lg:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl flex flex-col gap-4">
             <div className="w-12 h-px bg-gold" />
             <p className="font-label text-label-md uppercase tracking-widest text-gold">
@@ -154,7 +154,7 @@ export function ContactQuoteView({
             <h1 className="font-display text-display-md-mobile lg:text-display-lg text-on-espresso text-balance">
               Request B2B Manufacturing Quote
             </h1>
-            <p className="font-body text-body-lg text-dark-on-surface-variant text-pretty">
+            <p className="font-body text-body-md sm:text-body-lg text-dark-on-surface-variant text-pretty">
               Share your target styles, leather grade, private-label embossing details, and
               destination port. Our Jajmau export desk responds directly with unit pricing, sample
               terms, and lead time confirmation.
@@ -164,7 +164,7 @@ export function ContactQuoteView({
       </section>
 
       {/* Main Split Grid */}
-      <section className="py-12 lg:py-20 max-w-7xl mx-auto px-6 lg:px-8 w-full flex-1">
+      <section className="py-10 sm:py-12 lg:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex-1">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left Column: Quote Form or Confirmation */}
           <div className="lg:col-span-7 space-y-8">
@@ -255,14 +255,14 @@ export function ContactQuoteView({
                   proforma pricing, sample timeline, and leather swatch availability.
                 </p>
 
-                <div className="flex flex-wrap items-center gap-3 pt-2">
+                <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-2">
                   <a
                     href={`https://wa.me/${EXPORT_CONTACT.whatsappNumber}?text=${encodeURIComponent(
                       buildQuoteSummaryText(latestQuote)
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-3 bg-whatsapp hover:bg-whatsapp-hover text-on-whatsapp rounded-sm font-label text-label-md uppercase tracking-wider transition-colors"
+                    className="inline-flex items-center justify-center gap-2 px-5 py-3 bg-whatsapp hover:bg-whatsapp-hover text-on-whatsapp rounded-sm font-label text-label-md uppercase tracking-wider transition-colors"
                   >
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                       chat
@@ -272,7 +272,7 @@ export function ContactQuoteView({
                   <button
                     type="button"
                     onClick={() => handleCopySummary(latestQuote)}
-                    className="inline-flex items-center gap-2 px-5 py-3 border border-light-outline text-light-on-surface rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-surface-container-high transition-colors cursor-pointer"
+                    className="inline-flex items-center justify-center gap-2 px-5 py-3 border border-light-outline text-light-on-surface rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-surface-container-high transition-colors cursor-pointer"
                   >
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                       {copiedSummary ? 'check' : 'content_copy'}
@@ -282,14 +282,14 @@ export function ContactQuoteView({
                   <button
                     type="button"
                     onClick={() => setLatestQuote(null)}
-                    className="px-5 py-3 bg-light-primary text-light-on-primary rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer"
+                    className="px-5 py-3 bg-light-primary text-light-on-primary rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer text-center"
                   >
                     Submit Another Inquiry
                   </button>
                   <button
                     type="button"
                     onClick={() => onNavigate('products')}
-                    className="px-5 py-3 border border-light-outline text-light-on-surface rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-surface-container-high transition-colors cursor-pointer"
+                    className="px-5 py-3 border border-light-outline text-light-on-surface rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-light-surface-container-high transition-colors cursor-pointer text-center"
                   >
                     Browse Collections
                   </button>
@@ -299,7 +299,7 @@ export function ContactQuoteView({
               <form
                 onSubmit={handleSubmit}
                 noValidate
-                className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-6 lg:p-8 space-y-6"
+                className="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-4 sm:p-6 lg:p-8 space-y-6"
               >
                 <div className="border-b border-light-outline-variant pb-4 flex flex-wrap items-center justify-between gap-2">
                   <div>
@@ -364,7 +364,7 @@ export function ContactQuoteView({
                               type="button"
                               onClick={() => onRemoveBasketItem(idx)}
                               aria-label={`Remove ${item.name}`}
-                              className="p-1.5 text-light-outline hover:text-light-error cursor-pointer"
+                              className="w-10 h-10 inline-flex items-center justify-center text-light-outline hover:text-light-error cursor-pointer"
                             >
                               <span className="material-symbols-outlined text-title-md" aria-hidden="true">
                                 delete
@@ -622,13 +622,13 @@ export function ContactQuoteView({
                   />
                 </div>
 
-                <div className="pt-2 flex flex-wrap items-center justify-between gap-4">
+                <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-4">
                   <p className="font-body text-body-sm text-light-on-surface-variant">
                     Direct Kanpur factory quotation — no intermediary fees.
                   </p>
                   <button
                     type="submit"
-                    className="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-7 py-3.5 rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-7 py-3.5 rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-light-primary-container transition-colors cursor-pointer"
                   >
                     <span>Submit Quote Inquiry</span>
                     <span className="material-symbols-outlined text-title-md" aria-hidden="true">
@@ -753,25 +753,25 @@ export function ContactQuoteView({
                 Commercial &amp; Export Terms
               </h3>
               <dl className="space-y-3 text-body-sm">
-                <div className="flex justify-between gap-4 border-b border-light-outline-variant pb-2">
+                <div className="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-4 border-b border-light-outline-variant pb-2">
                   <dt className="text-light-on-surface-variant">Production Capacity</dt>
-                  <dd className="font-mono text-light-on-surface text-right">
+                  <dd className="font-mono text-light-on-surface sm:text-right">
                     Flexible &amp; Scalable (As Per Buyer Demand)
                   </dd>
                 </div>
-                <div className="flex justify-between gap-4 border-b border-light-outline-variant pb-2">
+                <div className="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-4 border-b border-light-outline-variant pb-2">
                   <dt className="text-light-on-surface-variant">Minimum Order</dt>
-                  <dd className="font-mono text-light-on-surface text-right tabular-nums">
+                  <dd className="font-mono text-light-on-surface sm:text-right tabular-nums">
                     MOQ: 100 PCS | Bulk Orders Accepted
                   </dd>
                 </div>
-                <div className="flex justify-between gap-4 border-b border-light-outline-variant pb-2">
+                <div className="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-4 border-b border-light-outline-variant pb-2">
                   <dt className="text-light-on-surface-variant">Dispatch Timeframe</dt>
                   <dd className="font-mono text-light-on-surface tabular-nums">25–30 days</dd>
                 </div>
-                <div className="flex justify-between gap-4 border-b border-light-outline-variant pb-2">
+                <div className="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-4 border-b border-light-outline-variant pb-2">
                   <dt className="text-light-on-surface-variant">Sampling</dt>
-                  <dd className="text-light-on-surface text-right">Available upon request</dd>
+                  <dd className="text-light-on-surface sm:text-right">Available upon request</dd>
                 </div>
                 <div>
                   <dt className="text-light-on-surface-variant">Payment Methods</dt>

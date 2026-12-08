@@ -15,36 +15,32 @@ export const EXPORT_CONTACT = {
 };
 
 export const STITCH_IMAGES = {
-  heroAtelier:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC95Us0eoNp1HHFt5XvkRStqZbf2sTZ2Lq8VDsumPxQ38IP1sr1y621XCPmIpsQZ2gqT3lZwI6YcZVHUMXuSx2o98nIBlvT2VCbMCD4Tr8yCvCgRZcy_5RCXAnCQiIkw0zdl8s-r-1K82pbimAvqUg4-GOilWW1tdK_r5gVMxvPCeSUumww_YmNw1oH_RjRjRQkr5cV-_hgGwqM0DIqXcsv4PYod86XAi4hJVMe634ZdG4hWbf9VFr14vIcyl0',
-  craftWorkshop:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCtZtN-pfJ9jD3qHV85ugxT3xMLsRJHp5xmqHXegEzSW-rqnPEilzhZu4fN6Z5GYizVnxvbI5zGGelG_bMCZvMStYVNWwZoWNqSI6_Wk0A_yHp2ftsSdDHq8nfPUV-eoay1eRXFzhNbCpFcSatdwLyF39kb1HluB1oD-I7VXqnsKRVNg9ri7497YN-_Gul373C-K_3L5qG0iNlRqmOK33anZO9tmoxw6oDswb5bWHesoBa8CdxRkXNitdMKBVlD',
-  lookbookBag:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBEVtjH3wvasQ4HuRS5Q_RiKNHQzJkZoJ0KLTvINCrU2jT8FvgGI2kAVA4gOHrsf4nLz3fcBwK3fm_KOIVHQRJ4waQCyT18juKBL3yKaZ5i8N1L40o-axvicS5wsxeqCGgQ1rVztPO7Q-7yMNddRtIymPGeBL9bfcELhxqRtPBcC8Pc8A9yCjE14Xc2Q7n6uRzr6I9R8CGbc_jKww4bj0KmdrjXI6Xh2jqwLGxJD1QpI9X5KkB7d5jKQTdxbAVO',
-  lookbookCraft:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC6IG1prdFeJPaTExbF6jng5KM9khX2z2XfmGbHsru9MbY9n_sJ9uf842vBFhFb9IH7t9JJ3Y9X3riMAn8zm1zpQUEHubR1VJ997ACXJkE3a5ghMWBNTm2i49RHHkmxXQ84UBPxZ1H-JsePILL4lqBIXinFz3wvsMupU6DQ9e4N-LdDQx0WLMW9Ird6oBMsUo3pYTgPJLlRaL4If6dxLxNQe9MWVwuNXmerpf7c_GDIA4JYYkUM4Sfr_HUV59DIhfA',
-  lookbookHardware:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCslHeu8g9H0ISDtKOTGBQI8-P5C8yUFKcrBWB2_4_ur5tPYpTe7orj0gF4AQLBSMYRvmv0fyQdgPeQVxjDYtT_AZ3atluVXPeagZqknhoq9xpq92Iajk8jR7R1zYDsWA5xP4iDnu1WZoIyBsgDPfLUHtM2TRil_2Vp7JRvFxum1zxuTaNC1mNFDLzgqStdY8t9glUYKrbERIdvUdW_jzey9bm8vPni5N4Ho4eH927PBUSSvEBjJZnhnK1wmoxg0uYSfIE',
-  lookbookPackaging:
-    'https://lh3.googleusercontent.com/aida/ALJJyrANg0mchc7KfFM7O4zEn3CYk-io_dfrktr9Aj2hfVBbnKCZkDb2S202hWi-4R_9FabNsN41wd2H4Ug-7CBFQnkYlmvCHETw26bzwTP5V1-gVPFuQMENR7NL6MHUEBAWXZX53QRPYJ7DjB5dkhHRT23EQIaTV-mu7yZrFySCxrjNCZse6BqVeDDSp4yHtIL17g3cRkf0wEdn2WpRLMmP-5abLO8Jto9p6pshp1yOBqQHxEmaShei3gQ-d-NlTMkYe6TC4C8A',
-  catHandbags:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBBjcPhj2VgM2v4My-0Gbe26czAeSuMI842BZU22oqca3IOe5IqCLiRaIJ5LrvWYgp27M8iUT9hTVlREF_5X-cPC9jwkWGP0rXp3_RPBvt5acdEX661JJFGaZDhddfwtyPW0hxnLacB6_1U99ImjYiGnx_1pi9K_otzkr5vzFhLKe7URx3wtHPY6EXjs8KC0tbdOwG__ey5UxM5gX-QKsts9eae2-uNNjCGw_GYsKYYlrUWFQ',
-  catJackets:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBnPoNmeSzrUpy-Utvbc5JGUiwvW9KJbEEwpLpsHfAs8srjEa4H5pqgk5AhvdVJScphYF0i6XEZWbVHNW2Cja6v4kdyQ4V3X4NNt-LOpZqq00G7-w1t2bf91JUulGj4LAkARd9eNbQ9EvQI75BdmuGtR15I28QMik_BASgQuXKL_ZI57dppsPQxtog8Qo2y5uLA0yiEPbVeZj0wXnr9qZS4GFgLuTVKo7o1TOyiYdcI3lXt',
-  catWalletsBelts:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB1RMWewtAhSrZL2EDFTiWpVu9t9lwHaCMUlfx_BUN2-MnzF0S2g28Uq-EiNXCBSdiFSFEfOqiKdAEITxKN-Kiq5Jf_wuOs3wopwGKrxN92UfdQ9vxawS_7UgFreQLV8T7wLE-rl8nv0j8GpQBWy9JJ9sm2Mnyh4o_ysnp2nnF7B6AiXr1vIiNq2WY8EVXR4tukKZkK4WYZJF1XK_-zSv0E240bzUgS8478yZK0-j6pvkEWaJ1-_YWaCg',
-  catShoesLoafers:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBXAxFdhVSFNp_dPXuCDMQ7dgCO5t1XBQlKEO42UVIHJbfNCIaooTkFCX8SkYy08BtaqGJkN1td3_f4vltUOEsI4q026I1VZXCSLqa3Ej64_F-ReHkiUm7US5zmxJ4JTKAWW2U-6jjzoXLs61UqgVWzHjJYi6FM72m7EGoAyjd2yPAfRVLC0AQ_j-3cFMFfImi6hcpO4l6fbLkc4TMr9Toz5kxdj2qHrdZE-LoBrc_gyvcQLEvGLGEH6m8',
-  catLaptopDuffle:
-    'https://lh3.googleusercontent.com/aida/ALJJyrARcZgEskd_bxJeH7ZzMhBBxNNqDk7asgtTLGw9dEnbOJw0kjkg_8O5Ngj3keJf0Chz5Ig2DmEoAI-VyWrehAYPUJAJID40aA8bbgOxbhYxqBKdrgBSGmBnXofflb5GkpXvcx9tCVHjdh44qzfHZ_Wxndg5SU5f3fJsYgQiZ79j-k0Ty6Smrt8_Vz0k7P4hNdw0Qc6Rr2O1IQjRRjnXFWARBYPqCsoYKTmtZPE8P1Gp1SYMNh8T-V4HtFw',
-  catAccessories:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBDMKasULI6pdVcylNV0pWq9sghpiLVqHHGH372b8lIpkZA1Wv0qyKOtrqkBtQVBo_uu4B17Zbae3a8AjLbqD9LjL3Q52NVpPCIT6D0JXKgQVSoZ-PdqypNadUH5T_TZ6SqP3UmlJlLTWLnUtoZ1_a2qBI8nhpJhiKWeU5VnKYuvVXtbe0hqsZgUboiJ0DNXIggJaZgcp-8E-YhaokdvSsV2JgIW8PBJlEs3_8SysWjU4mbdP6wgxs',
-  oemPackaging:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAHnq7oVkUhRnywiesiqAIVPXooybfcoFs2sQTU8IONBUAnX8FEMOI8k_c7hYwLkekN1LtVVJD1jl_a2LEd3b-KDLDJzpPxxBxlTcarCYQtRpWyoX4S_sajkw1pwu8IHNt9KaCMIgymipjE2ohMSoHs0VGcevnTkzdw48MOCgTHh5NMCGDe9d-9dCdjVxwCpJZ80fcKC4TSnVBGUPd1lrBURtGL9gWVFx_PEAd_brhe2QB50Htlv2GUOX3dgYhGfx8',
-  qaStitching:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDhe9DRBZjF0e8AqS7w4upUe4rhbHhSmWfPw2DIwHoMlHv6qQzYcoyH9HGyPMzNOo8KwypcNPV3qlSgMlyG7PcqtrB2w7eRDeObHfvqrIFFo57I3Io607MacxTcHVq6xUtg0wZaDEjM_Vfz8vRFxEgaNs-VwgC6DgTZvkRYNWUwuBmEsGlG1S94owZZXqWmiM1JDblQaeQdrTjoBkCGfO0mvlsrY2BJDfKd8MJ8DSUzLHiaw5bIRfC6N3ZfPTw',
-  exportLogistics:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC5OvN2vL1IgXlP2M38eGSUETMtti7XJfqxTfw9LOnS70YfiKqg3ctdMvYyzPgvqbVTpvQxIhwBcxYTWTvEcuhDGzFSh0uF459fp2oIEPdZmQFocVKLuzgzf5_iEtGtWC-y9W9Tu-6EZVsEqeZlP2dm9HEGU3U5agHo_Z7iBXz48CMzRYYqVTR2N8cIQ2dyuk8T_8ZXLm5R1ogwXKPAet30jsR1HtXPTjrq3I85G62GLIHw2qV4vxU1eY4Fi7Bbj_v1',
+  heroAtelier: '/images/hero-atelier.jpg',
+  kanpurFactory: '/images/kanpur-workshop.jpg',
+  craftWorkshop: '/images/craft-workshop.jpg',
+  handbagBrown: '/images/handbags.jpg',
+  womensToteTanBlack: '/images/womens-tote.jpg',
+  jacketBlackBiker: '/images/jackets.jpg',
+  beltBrownGold: '/images/belt-gold-buckle.jpg',
+  walletBlackBifold: '/images/wallet-black-bifold.jpg',
+  shoesLoafers: '/images/shoes-loafers.jpg',
+  duffleTanTravel: '/images/duffle-tan-travel.jpg',
+  leatherTexture: '/images/leather-texture.jpg',
+  catAccessoriesPlate: '/images/plate-accessories-hero.svg',
+  oemPackaging: '/images/oem-embossing.jpg',
+  qaStitching: '/images/qc-hides-hardware.jpg',
+  exportLogistics: '/images/export-warehouse.jpg',
+  plateBucketBag: '/images/plate-bucket-bag.svg',
+  plateBomberJacket: '/images/plate-bomber-jacket.svg',
+  plateLeatherBlazer: '/images/plate-leather-blazer.svg',
+  plateSlimCardholder: '/images/plate-slim-cardholder.svg',
+  plateCaptoeOxford: '/images/plate-captoe-oxford.svg',
+  plateChelseaBoot: '/images/plate-chelsea-boot.svg',
+  plateLaptopBriefcase: '/images/plate-laptop-briefcase.svg',
+  plateMessengerSatchel: '/images/plate-messenger-satchel.svg',
+  platePassportSet: '/images/plate-passport-set.svg',
+  plateWatchRoll: '/images/plate-watch-roll.svg',
+  plateValetDesk: '/images/plate-valet-desk.svg',
 };
 
 export const PRODUCT_CATEGORIES: ProductCategory[] = [
@@ -55,8 +51,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Structured totes, satchels, and crossbody bags in full-grain and top-grain cowhide.',
     moqLabel: 'MOQ: 100 PCS',
-    image: STITCH_IMAGES.catHandbags,
-    imageAlt: 'Genuine leather structured tote handbag',
+    image: STITCH_IMAGES.womensToteTanBlack,
+    imageAlt: 'Two-tone tan and black womens structured genuine leather tote handbag',
   },
   {
     id: 'jackets',
@@ -65,8 +61,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Moto, bomber, and tailored blazers crafted in supple sheep and lambskin leather.',
     moqLabel: 'MOQ: 100 PCS',
-    image: STITCH_IMAGES.catJackets,
-    imageAlt: 'Tailored black genuine leather jacket',
+    image: STITCH_IMAGES.jacketBlackBiker,
+    imageAlt: 'Black mens genuine leather biker jacket on wooden hanger',
   },
   {
     id: 'wallets-belts',
@@ -75,8 +71,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Bifold wallets, slim cardholders, and full-grain formal & casual belts with custom buckles.',
     moqLabel: 'MOQ: 100 PCS',
-    image: STITCH_IMAGES.catWalletsBelts,
-    imageAlt: 'Genuine leather bifold wallets and stitched dress belts',
+    image: STITCH_IMAGES.beltBrownGold,
+    imageAlt: 'Brown full-grain leather belt with solid gold brass buckle flat lay',
   },
   {
     id: 'shoes-loafers',
@@ -85,7 +81,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Penny loafers, derbies, and dress oxfords with hand-finished leather uppers and linings.',
     moqLabel: 'MOQ: 100 PAIRS',
-    image: STITCH_IMAGES.catShoesLoafers,
+    image: STITCH_IMAGES.shoesLoafers,
     imageAlt: 'Hand-burnished tan genuine leather penny loafers',
   },
   {
@@ -95,8 +91,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Executive laptop briefcases, messenger bags, and cabin-sized leather weekender duffles.',
     moqLabel: 'MOQ: 100 PCS',
-    image: STITCH_IMAGES.catLaptopDuffle,
-    imageAlt: 'Chestnut genuine leather duffle bag and laptop briefcase',
+    image: STITCH_IMAGES.duffleTanTravel,
+    imageAlt: 'Cognac tan genuine leather weekender travel duffle bag',
   },
   {
     id: 'accessories',
@@ -105,8 +101,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     description:
       'Passport sleeves, watch rolls, desk mats, and corporate gifting leather sets.',
     moqLabel: 'MOQ: 100 PCS',
-    image: STITCH_IMAGES.catAccessories,
-    imageAlt: 'Genuine leather passport holder, watch roll, and valet tray',
+    image: STITCH_IMAGES.catAccessoriesPlate,
+    imageAlt: 'Genuine leather passport holder, watch roll, and valet tray specification plate',
   },
 ];
 
@@ -132,31 +128,31 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Saddle Tan', 'Espresso', 'Obsidian Black', 'Cognac'],
     oemOptions: ['Blind Debossing', 'Gold Foil Stamp', 'Custom Woven Label', 'Branded Dust Bag'],
     packingSpec: 'Individual non-woven dust bag + silica gel + 5-ply moisture-sealed master carton',
-    image: STITCH_IMAGES.catHandbags,
-    imageAlt: 'Kanpur Structured Executive Tote in saddle tan cowhide',
+    image: STITCH_IMAGES.handbagBrown,
+    imageAlt: 'Brown premium genuine leather structured handbag on warm tan background',
   },
   {
     id: 'hb-saddle-crossbody',
     sku: 'RLC-HB-104',
     categoryId: 'handbags',
     categoryLabel: 'Leather Handbags',
-    name: 'Flap Saddle Crossbody Satchel',
+    name: 'Two-Tone Women\'s Structured Leather Tote',
     leatherGrade: 'Top-Grain Leather',
     summary:
-      'Clean-lined crossbody satchel with adjustable strap, magnetic concealed clasp, and edge-painted seams.',
+      'Architectural tan and obsidian black women\'s leather tote with buckled straps, brass base studs, and gusseted interior.',
     moq: 'MOQ: 100 PCS',
     moqQty: 100,
     unitLabel: 'PCS',
     leadTime: '25–30 Days',
-    dimensions: '26 × 19 × 8 cm',
-    thickness: '1.3–1.5 mm pebbled cowhide',
-    hardware: 'Antique brass D-rings & smooth-glide YKK zip',
+    dimensions: '35 × 28 × 13 cm',
+    thickness: '1.4–1.5 mm two-tone pebbled & smooth cowhide',
+    hardware: 'Brushed gold buckles & smooth-glide YKK zip',
     lining: 'Microsuede or organic cotton drill',
-    colors: ['Cognac', 'Oxblood', 'Olive', 'Black'],
+    colors: ['Tan & Black', 'Cognac', 'Oxblood', 'Obsidian Black'],
     oemOptions: ['Custom Buckle Engraving', 'Blind Debossing', 'Rigid Gift Box'],
     packingSpec: 'Stuffed with acid-free tissue + dust bag + export poly-lined carton',
-    image: STITCH_IMAGES.lookbookHardware,
-    imageAlt: 'Flap Saddle Crossbody Satchel with brushed brass hardware',
+    image: STITCH_IMAGES.womensToteTanBlack,
+    imageAlt: 'Two-tone tan and black womens leather tote bag on travertine plinth',
   },
   {
     id: 'hb-atelier-bucket',
@@ -178,8 +174,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Chestnut', 'Warm Taupe', 'Espresso', 'Black'],
     oemOptions: ['Foil Logo Stamp', 'Custom Hangtags', 'Cotton Dust Bag'],
     packingSpec: 'Individual dust cover + corrugated export carton (12 pcs/carton)',
-    image: STITCH_IMAGES.craftWorkshop,
-    imageAlt: 'Handcrafted drawstring bucket bag craftsmanship',
+    image: STITCH_IMAGES.plateBucketBag,
+    imageAlt: 'Drawstring Atelier Bucket Bag specification plate',
   },
 
   // Jackets
@@ -203,8 +199,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Jet Black', 'Dark Espresso', 'Cognac', 'Oxblood'],
     oemOptions: ['Custom Zipper Pulls', 'Woven Neck Label', 'Leather Size Tab', 'Garment Bag'],
     packingSpec: 'Flat-packed on padded hanger or folded in breathable garment bag',
-    image: STITCH_IMAGES.catJackets,
-    imageAlt: 'Tailored black lambskin moto jacket',
+    image: STITCH_IMAGES.jacketBlackBiker,
+    imageAlt: 'Black mens genuine leather biker jacket on wooden hanger',
   },
   {
     id: 'jk-flight-bomber',
@@ -226,8 +222,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Chestnut Brown', 'Espresso', 'Midnight Black'],
     oemOptions: ['Embossed Leather Patch', 'Custom Lining Print', 'Private Label Hangtag'],
     packingSpec: 'Individual poly-sleeve + desiccant + waterproofed export carton',
-    image: STITCH_IMAGES.lookbookCraft,
-    imageAlt: 'Heritage flight bomber leather jacket stitching detail',
+    image: STITCH_IMAGES.plateBomberJacket,
+    imageAlt: 'Heritage Flight Bomber Jacket technical specification plate',
   },
   {
     id: 'jk-tailored-blazer',
@@ -249,8 +245,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Dark Espresso', 'Black', 'Saddle Cognac'],
     oemOptions: ['Custom Inner Pocket Label', 'Branded Garment Cover', 'Bespoke Sizing'],
     packingSpec: 'Garment bag on wide-shoulder hanger in reinforced export box',
-    image: STITCH_IMAGES.heroAtelier,
-    imageAlt: 'Tailored leather blazer and artisanal collection',
+    image: STITCH_IMAGES.plateLeatherBlazer,
+    imageAlt: 'Two-Button Tailored Leather Blazer pattern specification plate',
   },
 
   // Wallets & Belts
@@ -274,8 +270,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Saddle Tan', 'Chestnut', 'Espresso', 'Black'],
     oemOptions: ['Blind Interior Debossing', 'Gold/Silver Foil Logo', 'Two-Piece Rigid Gift Box'],
     packingSpec: 'Tissue-wrapped in rigid private-label box, 100 pcs/master export carton',
-    image: STITCH_IMAGES.catWalletsBelts,
-    imageAlt: 'Genuine leather bifold wallet and stitched dress belt',
+    image: STITCH_IMAGES.walletBlackBifold,
+    imageAlt: 'Black genuine bifold leather wallet with fine stitching detail',
   },
   {
     id: 'wb-dress-belt',
@@ -294,11 +290,11 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     thickness: '3.6–4.0 mm single-layer full-grain strap',
     hardware: 'Solid brass / Zinc alloy nickel-free buckle',
     lining: 'Single-piece full grain or nubuck-backed',
-    colors: ['Black', 'Dark Havana', 'Cognac', 'Tan'],
+    colors: ['Saddle Brown', 'Black', 'Dark Havana', 'Cognac'],
     oemOptions: ['Laser-Engraved Buckle', 'Tip Logo Debossing', 'Custom Belt Sleeve'],
     packingSpec: 'Coiled in cotton pouch or flat-packed in custom display boxes',
-    image: STITCH_IMAGES.lookbookPackaging,
-    imageAlt: 'Private-label wallet and belt presentation box',
+    image: STITCH_IMAGES.beltBrownGold,
+    imageAlt: 'Brown full-grain leather belt with solid gold brass buckle flat lay',
   },
   {
     id: 'wb-slim-cardholder',
@@ -320,8 +316,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Obsidian', 'Saddle Tan', 'Deep Forest', 'Oxblood'],
     oemOptions: ['Foil Monogramming', 'Blind Deboss', 'Presentation Box'],
     packingSpec: 'Individual cotton sleeve + rigid gift box + export carton',
-    image: STITCH_IMAGES.catAccessories,
-    imageAlt: 'Minimalist slim leather cardholder and accessories',
+    image: STITCH_IMAGES.plateSlimCardholder,
+    imageAlt: 'Minimalist Six-Card Slim Sleeve technical specification plate',
   },
 
   // Shoes & Loafers
@@ -345,7 +341,7 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Burnished Tan', 'Espresso', 'Oxblood', 'Black'],
     oemOptions: ['Insole Gold Foil Crest', 'Outsole Embossing', 'Custom Shoe Box & Bags'],
     packingSpec: 'Individual shoe bags + shoe trees (optional) + branded rigid shoe box',
-    image: STITCH_IMAGES.catShoesLoafers,
+    image: STITCH_IMAGES.shoesLoafers,
     imageAlt: 'Hand-burnished tan genuine leather penny loafers',
   },
   {
@@ -368,8 +364,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Jet Black', 'Dark Espresso', 'Antique Cognac'],
     oemOptions: ['Bespoke Last Adjustments', 'Private Label Sock Stamp', 'Custom Box'],
     packingSpec: 'Tissue-wrapped pair in cotton dust bags + 10 pairs/master carton',
-    image: STITCH_IMAGES.qaStitching,
-    imageAlt: 'Precision leather stitching and footwear finishing',
+    image: STITCH_IMAGES.plateCaptoeOxford,
+    imageAlt: 'Executive Cap-Toe Dress Oxford technical specification plate',
   },
   {
     id: 'sl-chelsea-boot',
@@ -391,8 +387,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Snuff Suede', 'Espresso Pull-Up', 'Black'],
     oemOptions: ['Custom Pull-Tab Jacquard', 'Private Label Insole', 'Branded Carton'],
     packingSpec: 'Pair packed with collar shapers + dust bags + export box',
-    image: STITCH_IMAGES.craftWorkshop,
-    imageAlt: 'Artisan leather workshop crafting footwear uppers',
+    image: STITCH_IMAGES.plateChelseaBoot,
+    imageAlt: 'Pull-On Suede & Grain Chelsea Boot technical specification plate',
   },
 
   // Laptop & Duffle Bags
@@ -416,8 +412,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Cognac', 'Chestnut', 'Dark Espresso', 'Black'],
     oemOptions: ['Debossed Luggage Tag', 'Custom Strap Pad Logo', 'Branded Cotton Dust Bag'],
     packingSpec: 'Folded flat or air-pillowed in heavy cotton dust bag + 5-ply master carton',
-    image: STITCH_IMAGES.lookbookBag,
-    imageAlt: 'Full-grain cognac cabin weekender duffle bag',
+    image: STITCH_IMAGES.duffleTanTravel,
+    imageAlt: 'Full-grain tan genuine leather weekender travel duffle bag',
   },
   {
     id: 'ld-executive-briefcase',
@@ -439,8 +435,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Chestnut', 'Espresso', 'Saddle Tan', 'Black'],
     oemOptions: ['Front Flap Debossing', 'Metal Nameplate', 'Custom Gift Packaging'],
     packingSpec: 'Protective foam corners + dust bag + moisture-barrier export carton',
-    image: STITCH_IMAGES.catLaptopDuffle,
-    imageAlt: 'Chestnut genuine leather duffle bag and laptop briefcase',
+    image: STITCH_IMAGES.plateLaptopBriefcase,
+    imageAlt: '16-Inch Executive Laptop Briefcase specification plate',
   },
   {
     id: 'ld-messenger-satchel',
@@ -462,8 +458,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Distressed Tan', 'Dark Brown', 'Black'],
     oemOptions: ['Blind Logo Stamp', 'Custom Woven Care Card', 'Dust Bag'],
     packingSpec: 'Individual dust cover + silica desiccant + 6 pcs/export carton',
-    image: STITCH_IMAGES.exportLogistics,
-    imageAlt: 'Export-grade packed leather messenger and duffle bags',
+    image: STITCH_IMAGES.plateMessengerSatchel,
+    imageAlt: 'Heritage Saddle Messenger Bag technical specification plate',
   },
 
   // Accessories
@@ -487,8 +483,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Saddle Tan', 'Navy', 'Espresso', 'Black'],
     oemOptions: ['Gold Foil Monogram', 'Blind Deboss', 'Presentation Gift Box'],
     packingSpec: 'Paired inside velvet-lined rigid presentation box',
-    image: STITCH_IMAGES.catAccessories,
-    imageAlt: 'Genuine leather passport holder, watch roll, and valet tray',
+    image: STITCH_IMAGES.platePassportSet,
+    imageAlt: 'Passport Sleeve & Luggage Tag Set specification plate',
   },
   {
     id: 'ac-watch-roll',
@@ -510,8 +506,8 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Cognac / Sand Suede', 'Espresso / Taupe', 'Black / Charcoal'],
     oemOptions: ['Custom Snap Engraving', 'Foil Logo Stamp', 'Rigid Luxury Box'],
     packingSpec: 'Individual dust pouch + rigid outer box + export master carton',
-    image: STITCH_IMAGES.oemPackaging,
-    imageAlt: 'Custom leather embossing and luxury watch roll packaging',
+    image: STITCH_IMAGES.plateWatchRoll,
+    imageAlt: 'Three-Slot Travel Watch Roll specification plate',
   },
   {
     id: 'ac-valet-desk-set',
@@ -533,45 +529,45 @@ export const PRODUCT_CATALOGUE: ProductItem[] = [
     colors: ['Saddle Tan', 'Espresso', 'Obsidian Black'],
     oemOptions: ['Hospitality Crest Embossing', 'Custom Size Specs', 'Gift Box'],
     packingSpec: 'Flat-packed with protective interleaf + export carton',
-    image: STITCH_IMAGES.lookbookPackaging,
-    imageAlt: 'Private-label desk mat and presentation packaging',
+    image: STITCH_IMAGES.plateValetDesk,
+    imageAlt: 'Executive Valet Tray & Desk Mat specification plate',
   },
 ];
 
 export const LOOKBOOK_ITEMS = [
   {
-    id: 'bag',
+    id: 'craft',
     spanFull: true,
     aspect: 'aspect-[16/9] max-h-[520px]',
-    image: STITCH_IMAGES.lookbookBag,
-    alt: 'Illustrative cognac full-grain leather weekender duffle bag and briefcase on basalt stone',
+    image: STITCH_IMAGES.craftWorkshop,
+    alt: 'Master leather artisan hand-stitching saddle tan cowhide with brass awl and waxed thread',
+    caption: 'Atelier bench craft — Precision hand-awl stitching and edge finishing on vegetable-tanned leather.',
+  },
+  {
+    id: 'bag',
+    spanFull: false,
+    aspect: 'aspect-[4/3]',
+    image: STITCH_IMAGES.handbagBrown,
+    alt: 'Brown premium structured genuine leather handbag on warm tan stone pedestal',
     caption:
-      'Illustrative campaign visual — Full-grain cognac travel duffle and executive briefcase silhouettes.',
+      'Structured leatherwork — Brown full-grain handbag in warm studio lighting.',
   },
   {
-    id: 'craft',
+    id: 'wallet',
     spanFull: false,
     aspect: 'aspect-[4/3]',
-    image: STITCH_IMAGES.lookbookCraft,
-    alt: 'Illustrative master artisan hand-stitching saddle tan cowhide with waxed linen thread',
-    caption: 'Illustrative bench craft — Precision hand-stitching and edge finishing.',
+    image: STITCH_IMAGES.walletBlackBifold,
+    alt: 'Black bifold genuine leather wallet showing precision perimeter stitching and burnished edges',
+    caption: 'Small leather goods — Matte obsidian black bifold wallet with uniform edge burnish.',
   },
   {
-    id: 'hardware',
+    id: 'texture',
     spanFull: false,
     aspect: 'aspect-[4/3]',
-    image: STITCH_IMAGES.lookbookHardware,
-    alt: 'Illustrative brushed solid brass buckles, antique gold zippers, and pebbled cognac leather',
-    caption: 'Illustrative hardware detail — Brushed brass buckles and smooth-glide metal zippers.',
-  },
-  {
-    id: 'packaging',
-    spanFull: false,
-    aspect: 'aspect-[4/3]',
-    image: STITCH_IMAGES.lookbookPackaging,
-    alt: 'Illustrative private-label presentation box, cotton dust bag, and saddle tan leather wallet',
+    image: STITCH_IMAGES.leatherTexture,
+    alt: 'Extreme close-up of genuine full-grain brown leather grain pores and waxed thread seam',
     caption:
-      'Illustrative private-label presentation — Rigid boxes, cotton dust bags, and custom embossing.',
+      'Verified hide character — Close-up of genuine full-grain leather grain and waxed linen stitching.',
   },
 ];
 
@@ -584,7 +580,7 @@ export const MANUFACTURING_PILLARS = [
     description:
       'Custom buyer logos via blind debossing, gold/silver foil stamping, custom hardware, bespoke linings, and branded dust bags or presentation boxes.',
     image: STITCH_IMAGES.oemPackaging,
-    imageAlt: 'Illustrative custom leather embossing and luxury packaging',
+    imageAlt: 'Hot-foil brass stamping machine embossing a gold logo onto a brown genuine leather wallet',
   },
   {
     id: 'quality-pillar',
@@ -594,7 +590,7 @@ export const MANUFACTURING_PILLARS = [
     description:
       'Every batch undergoes hide verification before cutting, in-line stitching tension checks, zipper and buckle testing, and final pre-dispatch inspection.',
     image: STITCH_IMAGES.qaStitching,
-    imageAlt: 'Close-up of waxed thread leather stitching and brushed brass hardware',
+    imageAlt: 'Factory inspector hands measuring cognac brown leather hide with a dial thickness gauge beside brass buckles and zippers',
   },
   {
     id: 'export-shipping',
@@ -604,7 +600,7 @@ export const MANUFACTURING_PILLARS = [
     description:
       'Moisture-protected export cartons with individual dust-bag wrapping. Estimated delivery timeframe of 25–30 days, subject to order specifications and confirmation.',
     image: STITCH_IMAGES.exportLogistics,
-    imageAlt: 'Export-grade kraft cartons and wrapped leather goods ready for air and sea freight',
+    imageAlt: 'Stacked MADE IN INDIA brown corrugated export cartons on pallets inside an international logistics warehouse',
   },
 ];
 

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Passport Sleeves, Watch Rolls &amp; Desk Sets">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.08"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="leatherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B88D44" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#4A2B11" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B08A42"/>
+      <stop offset="50%" stop-color="#E4C680"/>
+      <stop offset="100%" stop-color="#9A7430"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="#E6D8C8"/>
+  <rect width="960" height="720" filter="url(#grain)" opacity="0.6"/>
+  <!-- Outer stitched craft frame -->
+  <rect x="28" y="28" width="904" height="664" fill="none" stroke="#4A2B11" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="38" y="38" width="884" height="644" fill="none" stroke="#4A2B11" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <!-- Top specification header -->
+  <text x="64" y="82" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" letter-spacing="3" fill="#4A2B11">COLLECTION 06 · ACCESSORIES</text>
+  <text x="896" y="82" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="2" fill="#6E5038">RADHE LEATHER CO. · KANPUR</text>
+  <line x1="64" y1="100" x2="896" y2="100" stroke="#4A2B11" stroke-opacity="0.3" stroke-width="1"/>
+  <!-- Central technical stage -->
+  <rect x="110" y="132" width="740" height="390" rx="4" fill="#F4ECE2" stroke="#4A2B11" stroke-opacity="0.25" stroke-width="1"/>
+  <line x1="480" y1="132" x2="480" y2="522" stroke="#4A2B11" stroke-opacity="0.1" stroke-dasharray="4 6"/>
+  <line x1="110" y1="327" x2="850" y2="327" stroke="#4A2B11" stroke-opacity="0.1" stroke-dasharray="4 6"/>
+  
+      <!-- Watch roll cylinder + passport sleeve + tray -->
+      <rect x="175" y="255" width="215" height="120" rx="52" fill="#6B3D1E" stroke="#4A2B11" stroke-width="2.5"/>
+      <line x1="250" y1="255" x2="250" y2="375" stroke="url(#brassGrad)" stroke-width="3"/>
+      <line x1="315" y1="255" x2="315" y2="375" stroke="url(#brassGrad)" stroke-width="3"/>
+      <circle cx="250" cy="340" r="6" fill="url(#brassGrad)"/>
+      <circle cx="315" cy="340" r="6" fill="url(#brassGrad)"/>
+      <!-- Passport jacket -->
+      <rect x="435" y="210" width="145" height="205" rx="8" fill="#1D1814" stroke="url(#brassGrad)" stroke-width="2"/>
+      <rect x="447" y="222" width="121" height="181" rx="4" fill="none" stroke="#B88D44" stroke-dasharray="6 5" stroke-width="1.5"/>
+      <circle cx="508" cy="295" r="24" fill="none" stroke="url(#brassGrad)" stroke-width="1.8"/>
+      <!-- Corner snapped valet tray -->
+      <rect x="625" y="245" width="160" height="145" rx="10" fill="#8A5229" stroke="#4A2B11" stroke-width="2.5"/>
+      <rect x="649" y="269" width="112" height="97" rx="4" fill="#6F401E" stroke="url(#brassGrad)" stroke-width="1.2"/>
+    
+  <!-- Bottom typography band -->
+  <line x1="64" y1="560" x2="896" y2="560" stroke="#4A2B11" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="64" y="596" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5" fill="#4A2B11">SMALL GOODS &amp; CORPORATE GIFTING</text>
+  <text x="896" y="596" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="1" fill="#6E5038">MOQ: 100 PCS · CUSTOM BOXES</text>
+  <text x="64" y="642" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="600" fill="#1B1510">Passport Sleeves, Watch Rolls &amp; Desk Sets</text>
+</svg>

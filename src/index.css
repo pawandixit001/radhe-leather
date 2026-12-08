@@ -61,12 +61,12 @@
   --color-dark-outline: #9E8E83;
   --color-dark-outline-variant: #51443B;
 
-  --font-display: "Playfair Display", Georgia, serif;
-  --font-headline: "Playfair Display", Georgia, serif;
-  --font-title: "Raleway", system-ui, sans-serif;
-  --font-body: "Raleway", system-ui, sans-serif;
-  --font-label: "Raleway", system-ui, sans-serif;
-  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+  --font-display: "Playfair Display", "Noto Serif", Georgia, "Times New Roman", Times, serif;
+  --font-headline: "Playfair Display", "Noto Serif", Georgia, "Times New Roman", Times, serif;
+  --font-title: "Raleway", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Raleway", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-label: "Raleway", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 
   --text-display-lg: 3.5rem;
   --text-display-lg--line-height: 3.875rem;
@@ -150,6 +150,17 @@
   --duration-state-change: 150ms;
   --duration-surface-enter: 300ms;
   --duration-image-zoom: 500ms;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
 }
 
 .material-symbols-outlined {

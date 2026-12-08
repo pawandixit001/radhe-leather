@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="Two-Button Tailored Leather Blazer">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.09"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="leatherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C5A059" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#603610" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B08A42"/>
+      <stop offset="50%" stop-color="#E4C680"/>
+      <stop offset="100%" stop-color="#9A7430"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="#EFE4D6"/>
+  <rect width="960" height="720" filter="url(#grain)" opacity="0.6"/>
+  <!-- Outer stitched craft frame -->
+  <rect x="28" y="28" width="904" height="664" fill="none" stroke="#603610" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="38" y="38" width="884" height="644" fill="none" stroke="#603610" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <!-- Top specification header -->
+  <text x="64" y="82" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" letter-spacing="3" fill="#603610">SKU · RLC-JK-209</text>
+  <text x="896" y="82" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15" letter-spacing="2" fill="#7A5B40">RADHE LEATHER CO. · KANPUR</text>
+  <line x1="64" y1="100" x2="896" y2="100" stroke="#603610" stroke-opacity="0.3" stroke-width="1"/>
+  <!-- Central technical stage -->
+  <rect x="110" y="132" width="740" height="390" rx="4" fill="#F8F2EA" stroke="#603610" stroke-opacity="0.25" stroke-width="1"/>
+  <line x1="480" y1="132" x2="480" y2="522" stroke="#603610" stroke-opacity="0.1" stroke-dasharray="4 6"/>
+  <line x1="110" y1="327" x2="850" y2="327" stroke="#603610" stroke-opacity="0.1" stroke-dasharray="4 6"/>
+  
+      <!-- Tailored notch lapel blazer -->
+      <path d="M415,180 L325,212 L292,415 L344,422 L366,282 L366,470 L476,470 L480,320 L484,470 L594,470 L594,282 L616,422 L668,415 L635,212 L545,180 Z" fill="#2A1D16" stroke="#603610" stroke-width="2.5"/>
+      <polygon points="415,180 480,315 445,250" fill="#3D291E" stroke="url(#brassGrad)" stroke-width="1.8"/>
+      <polygon points="545,180 480,315 515,250" fill="#3D291E" stroke="url(#brassGrad)" stroke-width="1.8"/>
+      <circle cx="480" cy="345" r="7" fill="url(#brassGrad)"/>
+      <circle cx="480" cy="395" r="7" fill="url(#brassGrad)"/>
+    
+  <!-- Bottom typography band -->
+  <line x1="64" y1="560" x2="896" y2="560" stroke="#603610" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="64" y="596" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" letter-spacing="2.5" fill="#603610">SOFT MILLED LAMBSKIN · HORN BUTTONS</text>
+  <text x="896" y="596" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" letter-spacing="1" fill="#7A5B40">0.75–0.9 MM · NOTCH LAPEL</text>
+  <text x="64" y="642" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="600" fill="#161310">Two-Button Tailored Leather Blazer</text>
+</svg>
